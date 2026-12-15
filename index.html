@@ -1,0 +1,615 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>(12-Track LP [AIKV]) — aikv</title>
+<meta name="description" content="(12-Track LP [AIKV]) by aikv — Interactive 48kHz 5-Stem Vinyl Gatefold, Verbatim Liner Notes & Lossless Masters.">
+<meta property="og:title" content="(12-Track LP [AIKV]) — aikv">
+<meta property="og:description" content="Interactive 48kHz 5-Stem Vinyl Gatefold & Verbatim Songbook by aikv.">
+<meta property="og:image" content="https://avikj.github.io/12-Track-LP-AIKV/artwork/cover_01.jpg">
+<style>
+  :root {
+    --bg: #050508; --s1: #0d0d13; --s2: #15151e; --s3: #1e1e2b;
+    --ln: rgba(255,255,255,0.09); --fg: #f7f7fb; --mut: #8d8ea3;
+    --gold: #efb978; --cyan: #47d7ff; --grn: #2ee59d; --rose: #ff5478; --purp: #b77bff; --org: #ff9436;
+  }
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    background:
+      radial-gradient(920px 440px at 14% -6%, rgba(239,185,120,0.14), transparent 62%),
+      radial-gradient(880px 500px at 88% 2%, rgba(71,215,255,0.09), transparent 60%),
+      var(--bg);
+    color: var(--fg);
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Inter", system-ui, sans-serif;
+    min-height: 100vh; -webkit-font-smoothing: antialiased;
+  }
+  .mono { font-family: ui-monospace, "SF Mono", Menlo, monospace; font-variant-numeric: tabular-nums; }
+  button { font: inherit; color: inherit; cursor: pointer; border: none; background: none; }
+  .topbar {
+    position: sticky; top: 0; z-index: 40;
+    display: flex; align-items: center; justify-content: space-between; gap: 14px; flex-wrap: wrap;
+    padding: 12px 24px; background: rgba(7,7,11,0.88); backdrop-filter: blur(18px); border-bottom: 1px solid var(--ln);
+  }
+  .brand { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+  .orb { width: 11px; height: 11px; border-radius: 50%; background: var(--gold); box-shadow: 0 0 14px var(--gold); }
+  .logo-txt { font-weight: 900; font-size: 16px; letter-spacing: 0.08em; }
+  .pill-badge {
+    font-size: 11px; font-weight: 800; padding: 3px 10px; border-radius: 999px;
+    background: rgba(239,185,120,0.13); border: 1px solid rgba(239,185,120,0.38); color: var(--gold);
+  }
+  .nav-pills { display: flex; gap: 8px; flex-wrap: wrap; }
+  .nav-a {
+    padding: 6px 13px; border-radius: 999px; background: var(--s2); border: 1px solid var(--ln);
+    color: var(--fg); text-decoration: none; font-size: 12px; font-weight: 700; transition: all 0.15s;
+  }
+  .nav-a:hover { border-color: var(--gold); background: var(--s3); }
+  .wrap { max-width: 1480px; margin: 0 auto; padding: 22px 24px 80px; }
+  .mode-banner {
+    display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap;
+    margin-bottom: 16px; padding: 12px 16px; border-radius: 16px;
+    background: linear-gradient(135deg, rgba(239,185,120,0.12), rgba(46,229,157,0.07));
+    border: 1px solid rgba(239,185,120,0.35);
+  }
+  .gatefold {
+    display: grid; grid-template-columns: 370px 1fr 330px; gap: 22px;
+    background: linear-gradient(155deg, rgba(22,22,32,0.94), rgba(11,11,17,0.97));
+    border: 1px solid rgba(239,185,120,0.28); border-radius: 24px; padding: 24px;
+    box-shadow: 0 28px 80px rgba(0,0,0,0.65); margin-bottom: 24px;
+  }
+  @media (max-width: 1180px) { .gatefold { grid-template-columns: 300px 1fr; } .stem-console { grid-column: 1 / -1; } }
+  @media (max-width: 760px) { .gatefold { grid-template-columns: 1fr; } }
+  .sleeve-stage {
+    position: relative; width: 100%; aspect-ratio: 1 / 1; border-radius: 18px; overflow: hidden;
+    background: #07070b; border: 1px solid rgba(255,255,255,0.14); box-shadow: 0 18px 46px rgba(0,0,0,0.72); cursor: zoom-in;
+  }
+  .sleeve-stage img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .sleeve-tag {
+    position: absolute; top: 12px; left: 12px; padding: 4px 10px; border-radius: 999px;
+    background: rgba(5,5,8,0.82); backdrop-filter: blur(8px); border: 1px solid rgba(239,185,120,0.45);
+    font-size: 10.5px; font-weight: 800; letter-spacing: 0.08em; color: var(--gold);
+  }
+  .platter-corner { position: absolute; right: 12px; bottom: 12px; width: 78px; height: 78px; border-radius: 50%; pointer-events: none; }
+  .platter-corner canvas { width: 100%; height: 100%; display: block; }
+  .now-col { display: flex; flex-direction: column; justify-content: space-between; gap: 14px; min-width: 0; }
+  .side-kicker { font-size: 11px; font-weight: 900; letter-spacing: 0.14em; color: var(--gold); text-transform: uppercase; }
+  .now-title { font-size: clamp(23px, 2.5vw, 35px); font-weight: 900; line-height: 1.08; letter-spacing: -0.02em; margin-top: 4px; }
+  .now-sub { font-size: 13px; color: var(--mut); line-height: 1.45; margin-top: 6px; }
+  .transport-strip { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+  .play-big {
+    padding: 12px 24px; border-radius: 999px; background: var(--gold); color: #09090b;
+    font-weight: 900; font-size: 14px; letter-spacing: 0.04em; box-shadow: 0 0 26px rgba(239,185,120,0.34);
+  }
+  .icon-btn {
+    padding: 10px 14px; border-radius: 999px; background: var(--s2); border: 1px solid var(--ln);
+    font-weight: 800; font-size: 12.5px; text-decoration: none; color: var(--fg);
+  }
+  .icon-btn:hover { border-color: var(--gold); background: var(--s3); }
+  .wave-card { background: rgba(7,7,11,0.75); border: 1px solid var(--ln); border-radius: 14px; padding: 10px 12px; }
+  #lpWaveCv { width: 100%; height: 54px; display: block; cursor: pointer; }
+  .wave-foot { display: flex; justify-content: space-between; font-size: 11px; color: var(--mut); margin-top: 5px; gap: 8px; flex-wrap: wrap; }
+  .liner-box {
+    background: rgba(9,9,14,0.72); border: 1px solid var(--ln); border-radius: 14px;
+    padding: 12px 14px; max-height: 185px; overflow-y: auto;
+  }
+  .liner-bar { font-size: 13.5px; line-height: 1.55; padding: 2px 0; color: #ececf4; }
+  .liner-bar span.mono { color: var(--mut); font-size: 11px; margin-right: 9px; }
+  .stem-console {
+    background: rgba(11,11,17,0.86); border: 1px solid var(--ln); border-radius: 18px;
+    padding: 16px; display: flex; flex-direction: column; justify-content: space-between; gap: 12px;
+  }
+  .con-head { display: flex; justify-content: space-between; align-items: center; font-size: 11px; font-weight: 900; letter-spacing: 0.1em; color: var(--mut); text-transform: uppercase; }
+  .fader-row { display: grid; grid-template-columns: 78px 1fr 25px 25px; align-items: center; gap: 7px; }
+  .flbl { font-size: 11px; font-weight: 800; display: flex; align-items: center; gap: 6px; }
+  .fdot { width: 7px; height: 7px; border-radius: 50%; }
+  input[type="range"] { accent-color: var(--gold); width: 100%; cursor: pointer; }
+  .ms { height: 23px; border-radius: 6px; background: var(--s2); border: 1px solid var(--ln); font-size: 10.5px; font-weight: 900; color: var(--mut); }
+  .ms.muted { background: rgba(255,84,120,0.22); border-color: var(--rose); color: var(--rose); }
+  .ms.solo { background: rgba(239,185,120,0.25); border-color: var(--gold); color: var(--gold); }
+  .fx-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 7px; }
+  .fx-btn {
+    padding: 8px 10px; border-radius: 9px; background: var(--s2); border: 1px solid var(--ln);
+    font-size: 11px; font-weight: 800; display: flex; justify-content: space-between; align-items: center;
+  }
+  .fx-btn.on { background: rgba(46,229,157,0.14); border-color: var(--grn); color: var(--grn); }
+  .speed-pills { display: flex; gap: 5px; flex-wrap: wrap; }
+  .sp-btn { padding: 5px 10px; border-radius: 7px; background: var(--s1); border: 1px solid var(--ln); font-size: 11px; font-weight: 800; color: var(--mut); }
+  .sp-btn.on { border-color: var(--gold); color: var(--gold); background: rgba(239,185,120,0.16); }
+  .sides-wrap { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; margin-bottom: 22px; }
+  @media (max-width: 1100px) { .sides-wrap { grid-template-columns: 1fr; } }
+  .side-panel { background: var(--s1); border: 1px solid var(--ln); border-radius: 20px; padding: 18px; display: flex; flex-direction: column; gap: 10px; }
+  .side-hdr { display: flex; justify-content: space-between; align-items: center; font-size: 12px; font-weight: 900; letter-spacing: 0.1em; text-transform: uppercase; color: var(--gold); padding-bottom: 6px; border-bottom: 1px solid var(--ln); }
+  .trow {
+    display: grid; grid-template-columns: 60px 1fr auto; gap: 13px; align-items: center;
+    padding: 9px 11px; border-radius: 14px; background: rgba(255,255,255,0.02); border: 1px solid transparent;
+    cursor: pointer; transition: all 0.15s;
+  }
+  .trow:hover { background: var(--s2); border-color: rgba(255,255,255,0.15); }
+  .trow.active { background: linear-gradient(135deg, rgba(239,185,120,0.16), rgba(21,21,30,0.96)); border-color: var(--gold); }
+  .tthumb { width: 60px; height: 60px; border-radius: 10px; overflow: hidden; background: #09090e; border: 1px solid rgba(255,255,255,0.14); }
+  .tthumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .tname { font-size: 15px; font-weight: 800; color: #fff; }
+  .tmeta { font-size: 11.5px; color: var(--mut); margin-top: 2px; }
+  .mini-a { padding: 6px 10px; border-radius: 8px; background: var(--s2); border: 1px solid var(--ln); font-size: 11px; font-weight: 800; color: var(--cyan); text-decoration: none; }
+  .mini-a:hover { border-color: var(--cyan); }
+  .zoom-modal { position: fixed; inset: 0; z-index: 90; background: rgba(3,3,6,0.92); display: none; align-items: center; justify-content: center; padding: 28px; cursor: zoom-out; }
+  .zoom-modal.open { display: flex; }
+  .zoom-modal img { max-width: 90vw; max-height: 88vh; border-radius: 20px; border: 1px solid rgba(239,185,120,0.5); box-shadow: 0 30px 90px #000; }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="brand">
+    <span class="orb"></span>
+    <span class="logo-txt">(12-Track LP [AIKV])</span>
+    <span class="pill-badge">aikv &middot; 48kHz / 24-Bit Separated 5-Stem Vinyl Gatefold</span>
+  </div>
+  <div class="nav-pills">
+    <a class="nav-a" href="https://soundcloud.com/aikv" target="_blank" rel="noopener" style="border-color:rgba(239,185,120,0.45);color:var(--gold)">SoundCloud (@aikv) &nearr;</a>
+    <a class="nav-a" href="https://github.com/avikj/12-Track-LP-AIKV/releases/tag/v1.0.0" target="_blank" rel="noopener" style="border-color:rgba(46,229,157,0.5);color:var(--grn)">48kHz / 24-Bit WAV Masters &darr;</a>
+    <a class="nav-a" href="https://github.com/avikj/12-Track-LP-AIKV" target="_blank" rel="noopener">GitHub Repo &nearr;</a>
+  </div>
+</header>
+
+<div class="wrap">
+  <div class="mode-banner">
+    <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap">
+      <span class="mono" style="font-size:11.5px;font-weight:900;color:var(--gold);letter-spacing:0.08em">(12-Track LP [AIKV]) &middot; CORE 12 LP + 10 DELUXE VAULT CUTS</span>
+      <span class="mono" style="font-size:11.5px;color:var(--fg)">&middot; 100% Verbatim Human Lyrics &middot; Live 5-Stem Mixer</span>
+    </div>
+    <div style="display:flex;align-items:center;gap:7px;flex-wrap:wrap">
+      <button type="button" class="sp-btn on vocModeBtn" data-vm="synth">1. VOCAL SYNTHESIS MIX</button>
+      <button type="button" class="sp-btn vocModeBtn" data-vm="inst">2. INSTRUMENTAL POCKET</button>
+      <button type="button" class="sp-btn vocModeBtn" data-vm="dub" style="border-color:rgba(183,123,255,0.45)">3. SYNTHESIS + DUB THROW</button>
+      <button type="button" class="sp-btn" id="playAllBtn" style="background:var(--gold);color:#08080c;border-color:var(--gold);padding:5px 12px">&#9654; PLAY LP (01&rarr;12)</button>
+    </div>
+  </div>
+
+  <section class="gatefold">
+    <div class="sleeve-stage" id="sleeveStage" title="Click to enlarge sleeve artwork">
+      <img id="heroCoverImg" src="artwork/cover_01.jpg" alt="">
+      <span class="sleeve-tag mono" id="heroSideBadge">SIDE A &middot; TRACK 01 / 12</span>
+      <div class="platter-corner"><canvas id="platterCv" width="160" height="160"></canvas></div>
+    </div>
+
+    <div class="now-col">
+      <div>
+        <div class="side-kicker mono" id="nowKicker">SIDE A &middot; 124 BPM &middot; 48kHz 5-STEM LP</div>
+        <h1 class="now-title" id="nowTitle">ISRAELIAN x MARIE CURIO x REAL LIFE</h1>
+        <div class="now-sub" id="nowSub"></div>
+      </div>
+
+      <div class="transport-strip">
+        <button type="button" class="icon-btn mono" id="prevBtn">&larr; PREV</button>
+        <button type="button" class="play-big" id="playBtn">&#9654; PLAY 5-STEM TRACK</button>
+        <button type="button" class="icon-btn mono" id="nextBtn">NEXT &rarr;</button>
+        <a class="icon-btn mono" id="dlWavBtn" href="#" target="_blank" rel="noopener" style="font-size:11.5px;border-color:rgba(46,229,157,0.45);color:var(--grn)">48k/24b WAV &darr;</a>
+        <a class="icon-btn mono" id="dlM4aBtn" href="masters/track_01_vocal.m4a" download style="font-size:11.5px">M4A &darr;</a>
+      </div>
+
+      <div class="wave-card">
+        <canvas id="lpWaveCv" width="960" height="110"></canvas>
+        <div class="wave-foot mono">
+          <span id="timeLbl">00:00 / 00:00</span>
+          <span style="color:var(--grn)">GAPLESS CONTINUOUS AUTO-ADVANCE</span>
+          <span id="barsCountBadge" style="color:var(--gold)">58 VERBATIM BARS</span>
+        </div>
+      </div>
+
+      <div class="liner-box" id="linerBox"></div>
+    </div>
+
+    <div class="stem-console">
+      <div class="con-head">
+        <span>Live 5-Stem Faders</span>
+        <button type="button" class="sp-btn" id="instToggleBtn">Mute Vocals</button>
+      </div>
+
+      <div style="display:flex;flex-direction:column;gap:9px">
+        <div class="fader-row">
+          <span class="flbl"><span class="fdot" style="background:var(--grn)"></span>SYNTH</span>
+          <input type="range" class="stRange" data-k="synth" min="0" max="1.35" step="0.01" value="1.0">
+          <button class="ms muteB" data-k="synth">M</button>
+          <button class="ms soloB" data-k="synth">S</button>
+        </div>
+        <div class="fader-row">
+          <span class="flbl"><span class="fdot" style="background:var(--rose)"></span>VOC/SOUL</span>
+          <input type="range" class="stRange" data-k="vocals" min="0" max="1.25" step="0.01" value="0.88">
+          <button class="ms muteB" data-k="vocals">M</button>
+          <button class="ms soloB" data-k="vocals">S</button>
+        </div>
+        <div class="fader-row">
+          <span class="flbl"><span class="fdot" style="background:var(--cyan)"></span>DRUMS</span>
+          <input type="range" class="stRange" data-k="drums" min="0" max="1.25" step="0.01" value="1.0">
+          <button class="ms muteB" data-k="drums">M</button>
+          <button class="ms soloB" data-k="drums">S</button>
+        </div>
+        <div class="fader-row">
+          <span class="flbl"><span class="fdot" style="background:var(--org)"></span>SUB/808</span>
+          <input type="range" class="stRange" data-k="bass" min="0" max="1.25" step="0.01" value="1.0">
+          <button class="ms muteB" data-k="bass">M</button>
+          <button class="ms soloB" data-k="bass">S</button>
+        </div>
+        <div class="fader-row">
+          <span class="flbl"><span class="fdot" style="background:var(--purp)"></span>MELODY</span>
+          <input type="range" class="stRange" data-k="other" min="0" max="1.25" step="0.01" value="0.95">
+          <button class="ms muteB" data-k="other">M</button>
+          <button class="ms soloB" data-k="other">S</button>
+        </div>
+      </div>
+
+      <div class="fx-grid">
+        <button type="button" class="fx-btn" id="sub37Btn"><span>36.7Hz Heel Sub</span><span class="mono" id="sub37Lbl">OFF</span></button>
+        <button type="button" class="fx-btn" id="dubBtn" style="border-color:rgba(183,123,255,0.4);color:#e2cbff"><span>DUB THROW</span><span class="mono" id="dubLbl">HOLD</span></button>
+      </div>
+
+      <div>
+        <div class="con-head" style="margin-bottom:6px">
+          <span>ASR-10 Varispeed</span>
+          <span class="mono" id="speedLbl" style="color:var(--gold)">0.0 st</span>
+        </div>
+        <div class="speed-pills">
+          <button type="button" class="sp-btn" data-st="-3.5">-3.5 Sizzurp</button>
+          <button type="button" class="sp-btn" data-st="-2">-2 Heavy</button>
+          <button type="button" class="sp-btn on" data-st="0">0 Master</button>
+          <button type="button" class="sp-btn" data-st="2">+2 Bright</button>
+          <button type="button" class="sp-btn" data-st="4">+4 Soul</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sides-wrap">
+    <div class="side-panel">
+      <div class="side-hdr"><span>SIDE A // TRACKS 01 &ndash; 06</span><span class="mono">(12-Track LP [AIKV])</span></div>
+      <div id="sideAMount" style="display:flex;flex-direction:column;gap:8px"></div>
+    </div>
+    <div class="side-panel">
+      <div class="side-hdr"><span>SIDE B // TRACKS 07 &ndash; 12</span><span class="mono">(12-Track LP [AIKV])</span></div>
+      <div id="sideBMount" style="display:flex;flex-direction:column;gap:8px"></div>
+    </div>
+  </section>
+
+  <section class="side-panel">
+    <div class="side-hdr"><span>DELUXE VAULT ENCORES // TRACKS 13 &ndash; 22</span><span class="mono">10 BONUS STUDIO CUTS</span></div>
+    <div id="bonusMount" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(360px,1fr));gap:10px"></div>
+  </section>
+</div>
+
+<div class="zoom-modal" id="zoomModal"><img id="zoomImg" src="" alt=""></div>
+
+<script>
+(function() {
+  "use strict";
+  const LP_TRACKS = [{"num": 1, "side": "A", "bpm": 124, "dur": 147.1, "mmss": "02:27", "sha": "fd0f28922d0e5dca", "title": "ISRAELIAN x MARIE CURIO x REAL LIFE", "desc": "58-Bar 9-Movement Opener · Cathedral Gospel × D-Hijaz → Studio Switch → Picardy Lift → Bare Piano → West-Coast Moog → Soul Finale", "cover": "artwork/cover_01.jpg", "vocalM4a": "masters/track_01_vocal.m4a", "instM4a": "masters/track_01_inst.m4a", "wavReleaseUrl": "https://github.com/avikj/12-Track-LP-AIKV/releases/download/v1.0.0/AIKV_01_ISRAELIAN_x_MARIE_CURIO_x_REAL_LIFE_48k24b.wav", "wavAssetName": "AIKV_01_ISRAELIAN_x_MARIE_CURIO_x_REAL_LIFE_48k24b.wav", "bars": ["caught me a feel n made me a million", "this shit unreal got me feeling israelian", "bittersweet money black n blue like chameleon", "got a landrace plug think he assyrian", "my dog hit you in the heel he achilleian", "all of my niggas working harder than riri been", "we praise the lord while he pity em", "its dangerous in the studio smoke bricks with rick rubio", "see the cards like yugioh.", "how you speak broke me no hablo smoke bricks of cash this pablo", "flow bricks of hash this kano dough.", "nino paid we know game, we dont see no hate, we see plates", "do u need water is u awake what do you know", "stupidhoe drop dat a big booty low", "lets make a movie slow we got chemistry she my marie curio", "take ha ass to mars she a goofy how", "im outside with the insiders", "bought it outright supplied the infighters", "gods word in my lighter n my fighters", "god alright but you brighter", "alright you niggas", "if you got two glocks betta pull two triggers", "you big boy but my boy shoes bigger", "you couldn't swim a mile in my sizzurp", "you stand on business yung nigga stand on pillars", "i take the stand n stand for killers", "close ya eyes n this shit'll get realer", "all right aall all right all right you niggas", "all right all right you niggas all right all right you niggas", "all right all right you niggas all right all right all right you niigas", "all right all right all right you niggass", "all night i stunt on bitches all right we going fishin", "finna catch me a bluefin", "fresh off the boat back to snoozin", "you gon wake up n learn a few things", "like how born in america niggas do things", "ruthless train a bitch how to suck on it toothless", "leave a nigga in the streets limbs useless", "oops this aint what i meant to do you is", "oops i aint meant to say that oh shoot its", "all i ever do anyways rudeness", "only thing i know how to do truth is", "only thing left on my mind is who you is", "addy boy got some sixties in my bag", "cali boy got some illies in my bag got some sillies in my bag", "i blew all my feelings on a bag", "i got bags inside my bags", "she got bags under her eyes", "cause we fucked for the 3rd night", "i got fat inside my lab", "i got cash n i got bad", "ask her what she like think i like her for what she like", "we aint gotta argue cause you really right", "hold her head up real high even when we get real high", "you the definition of real life", "back at cal i sold addy to a methhead", "next day sold crack to a cocainist", "w no parents let her go brainless"]}, {"num": 2, "side": "A", "bpm": 130, "dur": 52.5, "mmss": "00:52", "sha": "c632cfdf1c35b5cf", "title": "VLADmIR voeVodSKY", "desc": "130 BPM Prog Cathedral Climax × D-Hijaz Univalence Lead × Analog Moog & Sub-Harmonic Organ", "cover": "artwork/cover_02.jpg", "vocalM4a": "masters/track_02_vocal.m4a", "instM4a": "masters/track_02_inst.m4a", "wavReleaseUrl": "https://github.com/avikj/12-Track-LP-AIKV/releases/download/v1.0.0/AIKV_02_VLADmIR_voeVodSKY_48k24b.wav", "wavAssetName": "AIKV_02_VLADmIR_voeVodSKY_48k24b.wav", "bars": []}, {"num": 3, "side": "A", "bpm": 138, "dur": 48.7, "mmss": "00:49", "sha": "f4af85c14b3d9310", "title": "Supercharged Sliders", "desc": "138 BPM Motorized 5-Stem Fader Velocity × Talkbox Funk Drive × Supercharger 808 Glide", "cover": "artwork/cover_03.jpg", "vocalM4a": "masters/track_03_vocal.m4a", "instM4a": "masters/track_03_inst.m4a", "wavReleaseUrl": "https://github.com/avikj/12-Track-LP-AIKV/releases/download/v1.0.0/AIKV_03_Supercharged_Sliders_48k24b.wav", "wavAssetName": "AIKV_03_Supercharged_Sliders_48k24b.wav", "bars": []}, {"num": 4, "side": "A", "bpm": 118, "dur": 56.95, "mmss": "00:57", "sha": "014832bfa541d0d2", "title": "back n forth", "desc": "118 BPM Bilateral Pendulum Bounce × West-Coast Clavinet × Swung Drum Call & Response", "cover": "artwork/cover_04.jpg", "vocalM4a": "masters/track_04_vocal.m4a", "instM4a": "masters/track_04_inst.m4a", "wavReleaseUrl": "https://github.com/avikj/12-Track-LP-AIKV/releases/download/v1.0.0/AIKV_04_back_n_forth_48k24b.wav", "wavAssetName": "AIKV_04_back_n_forth_48k24b.wav", "bars": []}, {"num": 5, "side": "A", "bpm": 110, "dur": 61.09, "mmss": "01:01", "sha": "be2377d98e06cf98", "title": "miller avenue", "desc": "110 BPM Mill Valley Redwood Fog → Mount Tamalpais Warm Soul Guitar, Vinyl Dust & Chamber Strings", "cover": "artwork/cover_05.jpg", "vocalM4a": "masters/track_05_vocal.m4a", "instM4a": "masters/track_05_inst.m4a", "wavReleaseUrl": "https://github.com/avikj/12-Track-LP-AIKV/releases/download/v1.0.0/AIKV_05_miller_avenue_48k24b.wav", "wavAssetName": "AIKV_05_miller_avenue_48k24b.wav", "bars": []}, {"num": 6, "side": "A", "bpm": 118, "dur": 65.09, "mmss": "01:05", "sha": "938cebc9612d595c", "title": "i love you sunshine", "desc": "9-Bar Haight-Ashbury Golden Hour Soul × Warm Brass Lift × Suitcase Rhodes Radiance", "cover": "artwork/cover_06.jpg", "vocalM4a": "masters/track_06_vocal.m4a", "instM4a": "masters/track_06_inst.m4a", "wavReleaseUrl": "https://github.com/avikj/12-Track-LP-AIKV/releases/download/v1.0.0/AIKV_06_i_love_you_sunshine_48k24b.wav", "wavAssetName": "AIKV_06_i_love_you_sunshine_48k24b.wav", "bars": ["ask me how im doin bitch im very fine.", "got head held high and she like the way i carry mine.", "think i seen ya before what's your name arianne?", "or was it erica. or mary ann?", "either way we could smoek some mary jane n honor time", "honestly think i found what i wanna find.", "i live a couple blocks down off the nine", "where i rise n grind we could buy the time to find the light inside ya humble mind", "smoke weed relax get cracked then ya rise n shine"]}, {"num": 7, "side": "B", "bpm": 136, "dur": 49.41, "mmss": "00:49", "sha": "99bf1c307555ee39", "title": "what’s NEXT", "desc": "136 BPM Side-B Ignition · Brutalist Stadium Brass × Heavy Arena Stomp × Ebonic Tectonics", "cover": "artwork/cover_07.jpg", "vocalM4a": "masters/track_07_vocal.m4a", "instM4a": "masters/track_07_inst.m4a", "wavReleaseUrl": "https://github.com/avikj/12-Track-LP-AIKV/releases/download/v1.0.0/AIKV_07_what_s_NEXT_48k24b.wav", "wavAssetName": "AIKV_07_what_s_NEXT_48k24b.wav", "bars": ["MY BLACK PANTHERS MOVE WITH ELEPHANTS THESE EBONIC TECTONICS"]}, {"num": 8, "side": "B", "bpm": 120, "dur": 64.0, "mmss": "01:04", "sha": "4210a708a3aff35d", "title": "beyond the horizon", "desc": "20-Bar Side-B Odyssey · Ultraviolet → Fountain Past Lives → Roaming Routeless → 36.7Hz Quake & Bronze Bell → Mountain Cabin → Wreak Havoc", "cover": "artwork/cover_08.jpg", "vocalM4a": "masters/track_08_vocal.m4a", "instM4a": "masters/track_08_inst.m4a", "wavReleaseUrl": "https://github.com/avikj/12-Track-LP-AIKV/releases/download/v1.0.0/AIKV_08_beyond_the_horizon_48k24b.wav", "wavAssetName": "AIKV_08_beyond_the_horizon_48k24b.wav", "bars": ["take them shades off baby they block the ultraviolet", "issa war outside straight ultraviolence", "if ya see a mountain betta start climbin", "got da money out da fountain where the youths recountin past lives", "the underground is ungrounded", "all roads lead to rome", "a real nigga pastime is roaming routeless", "she put sunscreen on at the beach on the screen while we sip lean out the fountain", "demons and angels got me n my niggas all surrounded", "its a god party n you aint invited if you aint about it", "speakers make the earth quake cause the world is groundless", "nikola tesla aint the only one who knew bout it", "when its a problem big buddha gon do sum bout it", "you wont know when the cash amount hit", "if you want it you gon keep doing something bout it", "im gods father bitch i aint heartless", "flight attendant named jasmine on ma private carpet", "i like jasmine in ma cabin mixed with the smell a mountains", "she like me n my bad habits", "we got good intentions so we wreak havoc"]}, {"num": 9, "side": "B", "bpm": 96, "dur": 60.0, "mmss": "01:00", "sha": "d9a64bbfa14a7dac", "title": "right to die", "desc": "96 BPM Chiaroscuro Confession · Bare Intimate Piano × 28-Band Polyphonic Prismizer Choir × Heartbeat Sub", "cover": "artwork/cover_09.jpg", "vocalM4a": "masters/track_09_vocal.m4a", "instM4a": "masters/track_09_inst.m4a", "wavReleaseUrl": "https://github.com/avikj/12-Track-LP-AIKV/releases/download/v1.0.0/AIKV_09_right_to_die_48k24b.wav", "wavAssetName": "AIKV_09_right_to_die_48k24b.wav", "bars": []}, {"num": 10, "side": "B", "bpm": 126, "dur": 53.33, "mmss": "00:53", "sha": "51fb8bc622adf01b", "title": "faceless", "desc": "14-Bar /eɪ/ Cascade · Places/Faces/Laces/Vases → Caymans/Vegas → Choir & Arena Drop → Botted Payments → Botanist Cloud", "cover": "artwork/cover_10.jpg", "vocalM4a": "masters/track_10_vocal.m4a", "instM4a": "masters/track_10_inst.m4a", "wavReleaseUrl": "https://github.com/avikj/12-Track-LP-AIKV/releases/download/v1.0.0/AIKV_10_faceless_48k24b.wav", "wavAssetName": "AIKV_10_faceless_48k24b.wav", "bars": ["places faces laces vases aint it dangerous", "playing games they raging careless J's is laceless", "paid in caymans", "made in vegas", "puttin niggas in jail what's the basis??", "put ya finger on the trigger kill a racist!", "you aint wake up today just to have patience.", "shoot straight cause medics aint need anotha patient", "ghenghis khan how i freed all of the asians", "barack obama call ma shots outrageous", "nigga this obamas nation", "nigga obamas nation we a bomb ya nation cause we abominations", "made a billy off some botted payments", "n my botanist said she like how our latest strain hit"]}, {"num": 11, "side": "B", "bpm": 104, "dur": 55.38, "mmss": "00:55", "sha": "6d9e0dadd140082c", "title": "Ocean eyes", "desc": "8-Bar Pacific Twilight Swell × Righteous / Likeness → Polyphonic Vocoder Sirens & Bioluminescent Stereo Tremolo", "cover": "artwork/cover_11.jpg", "vocalM4a": "masters/track_11_vocal.m4a", "instM4a": "masters/track_11_inst.m4a", "wavReleaseUrl": "https://github.com/avikj/12-Track-LP-AIKV/releases/download/v1.0.0/AIKV_11_Ocean_eyes_48k24b.wav", "wavAssetName": "AIKV_11_Ocean_eyes_48k24b.wav", "bars": ["niggas aint know their left hand from righteous god the only nigga to ever leave a nigga lifeless", "you wasn't made to live like this", "you was made in his likeness", "you was made to fuck a white bitch", "make her come right quick", "move on next day a new type bitch", "a she gon do what you like bitch get on ha knees for your highness", "caught between all these kylies and sirens is you lost who you admirin"]}, {"num": 12, "side": "B", "bpm": 144, "dur": 46.67, "mmss": "00:47", "sha": "f5c5b749eb21766b", "title": "restless", "desc": "12-Bar Halftime LP Closer · Trenches Piano → Cruiser Siren → 3×3 Triplet Hats & Fourway Kick → Velvet Rhodes → 9-1-1 DTMF Coda", "cover": "artwork/cover_12.jpg", "vocalM4a": "masters/track_12_vocal.m4a", "instM4a": "masters/track_12_inst.m4a", "wavReleaseUrl": "https://github.com/avikj/12-Track-LP-AIKV/releases/download/v1.0.0/AIKV_12_restless_48k24b.wav", "wavAssetName": "AIKV_12_restless_48k24b.wav", "bars": ["i was in the trenches when my bitch left me", "pistol whippin wit ma lefty while my heart dead empty", "fillin hearts cause da lord give plenty", "i duck at windows so the sights can't bless me", "red lights flashin might tempt me", "for them blue lights we keep nines ready", "my three by three aint friendly", "do a fourway if a fine ting tempt me", "first thing i asked for ha badge number", "then i nut on ha badge leave her in a slumber", "now she callin me sayin that dick do wonders", "911 call me i need a new number"]}, {"num": 13, "side": "BONUS", "bpm": 128, "dur": 52.5, "mmss": "00:52", "sha": "60e33f27697ab9fc", "title": "pacifist bums (Bonus Track)", "desc": "20-Bar Bonus Encore · City of Angels Soul → Internet Packet Drop → 8-Bit Arcade Pellets Switch → Mythic/Mystic Cathedral Bells", "cover": "artwork/cover_13.jpg", "vocalM4a": "masters/track_13_vocal.m4a", "instM4a": "masters/track_13_inst.m4a", "wavReleaseUrl": "https://github.com/avikj/12-Track-LP-AIKV/releases/download/v1.0.0/AIKV_13_pacifist_bums_Bonus_Track_48k24b.wav", "wavAssetName": "AIKV_13_pacifist_bums_Bonus_Track_48k24b.wav", "bars": ["Where an activist from bitch the city of angels got a fifty n some painkillers", "Shook his hand n smiled for a sec he was actin like we aint killers", "Rapin n pillaging in the saint killers", "You aint with us if you aint with us", "Best believe you aint witnessin\\ business n livin", "We live well cause we live different", "Hope you got another minute cause these bars infinite", "Who invented the internet", "If its a white boy its gon be an incident", "Who you think invented the internet", "Bitch I smoke crack", "Then I sell it", "Im pac man", "Wit da pellets", "Smokin too much loud", "Before you seem him u gon smell it", "Top floor boss gotta story he gon tell it", "You aint with us if you aint with it", "It aint k hunna if it aint mythic", "It aint stick with me if it aint mystic"]}, {"num": 14, "side": "BONUS", "bpm": 122, "dur": 70.82, "mmss": "01:11", "sha": "a418819baa073f07", "title": "melanized (brown money)", "desc": "29-Bar 3-Movement Cut · Winter Celesta → Carousel Strings → 7-Color Brown Money & 360° Surround Orbit → Rain-Check Coda", "cover": "artwork/cover_14.jpg", "vocalM4a": "masters/track_14_vocal.m4a", "instM4a": "masters/track_14_inst.m4a", "wavReleaseUrl": "https://github.com/avikj/12-Track-LP-AIKV/releases/download/v1.0.0/AIKV_14_melanized_brown_money_48k24b.wav", "wavAssetName": "AIKV_14_melanized_brown_money_48k24b.wav", "bars": ["white girls get melanized by da scorpios n geminis", "we too busy to be tellin lies", "she a straight-shooter with da felon-eyes", "she want ma chains and ma child but i aint sellin mine", "fell in luv wit a girl named caroline", "alright it was carolyn ma tongue paralyzed", "ya ever seen a good girl get feralized", "first things first she get da pussy sterilized", "then she let a nigga terrorize", "weight of the world on her shoulders she cant carry mine", "my missle bust on ha face and ha toes merry christmastime", "barry bonds how we let them berries fly", "got columbine lookin like a fairytale storyline", "we got horses in them porsches on a merry go round", "bought a mac from steve n sold larry old sounds", "water cycle watch ya money go down", "white money black money blue money green money red money bread money bitch my money brown", "ching chong bitch thats a funny sound", "laughin to the bank surrounded by clowns", "now they laughin w me its surround sound", "to be honesst my first bih was brown", "smokin chronic bustin music loud", "she prolly look good in a crown", "fell of the map we aint been around", "we was doing things that aint allowed", "type shit these new hoes do for a crowd", "on the internet", "take a tip from a nigga n leave him w a rain check", "got a couple messages that i aint check"]}, {"num": 15, "side": "BONUS", "bpm": 126, "dur": 60.95, "mmss": "01:01", "sha": "ef446c5410cda623", "title": "ultraviolet (roaming routeless)", "desc": "20-Bar 126 BPM Roman × 29Hz Coil Quake × Hijaz Carpet Flip", "cover": "artwork/cover_15.jpg", "vocalM4a": "masters/track_15_vocal.m4a", "instM4a": "masters/track_15_inst.m4a", "wavReleaseUrl": "https://github.com/avikj/12-Track-LP-AIKV/releases/download/v1.0.0/AIKV_15_ultraviolet_roaming_routeless_48k24b.wav", "wavAssetName": "AIKV_15_ultraviolet_roaming_routeless_48k24b.wav", "bars": ["take them shades off baby they block the ultraviolet", "issa war outside straight ultraviolence", "if ya see a mountain betta start climbin", "got da money out da fountain where the youths recountin past lives", "the underground is ungrounded", "all roads lead to rome", "a real nigga pastime is roaming routeless", "she put sunscreen on at the beach on the screen while we sip lean out the fountain", "demons and angels got me n my niggas all surrounded", "its a god party n you aint invited if you aint about it", "speakers make the earth quake cause the world is groundless", "nikola tesla aint the only one who knew bout it", "when its a problem big buddha gon do sum bout it", "you wont know when the cash amount hit", "if you want it you gon keep doing something bout it", "im gods father bitch i aint heartless", "flight attendant named jasmine on ma private carpet", "i like jasmine in ma cabin mixed with the smell a mountains", "she like me n my bad habits", "we got good intentions so we wreak havoc"]}, {"num": 16, "side": "BONUS", "bpm": 146, "dur": 39.45, "mmss": "00:39", "sha": "81439ce9797ff371", "title": "obamas nation (abominations)", "desc": "10-Bar 146 BPM Native Halftime Arena Choir × Steppe Zither × Stadium Stomp Flip", "cover": "artwork/cover_16.jpg", "vocalM4a": "masters/track_16_vocal.m4a", "instM4a": "masters/track_16_inst.m4a", "wavReleaseUrl": "https://github.com/avikj/12-Track-LP-AIKV/releases/download/v1.0.0/AIKV_16_obamas_nation_abominations_48k24b.wav", "wavAssetName": "AIKV_16_obamas_nation_abominations_48k24b.wav", "bars": ["puttin niggas in jail what's the basis??", "put ya finger on the trigger kill a racist!", "you aint wake up today just to have patience.", "shoot straight cause medics aint need anotha patient", "ghenghis khan how i freed all of the asians", "barack obama call ma shots outrageous", "nigga this obamas nation", "nigga obamas nation we a bomb ya nation cause we abominations", "made a billy off some botted payments", "n my botanist said she like how our latest strain hit"]}, {"num": 17, "side": "BONUS", "bpm": 124, "dur": 54.19, "mmss": "00:54", "sha": "81095b792f8f83f3", "title": "911 (badge number)", "desc": "12-Bar 124 BPM Doppler Siren × Velvet Slow-Jam Rhodes × Telephone DTMF Flip", "cover": "artwork/cover_17.jpg", "vocalM4a": "masters/track_17_vocal.m4a", "instM4a": "masters/track_17_inst.m4a", "wavReleaseUrl": "https://github.com/avikj/12-Track-LP-AIKV/releases/download/v1.0.0/AIKV_17_911_badge_number_48k24b.wav", "wavAssetName": "AIKV_17_911_badge_number_48k24b.wav", "bars": ["i was in the trenches when my bitch left me", "pistol whippin wit ma lefty while my heart dead empty", "fillin hearts cause da lord give plenty", "i duck at windows so the sights can't bless me", "red lights flashin might tempt me", "for them blue lights we keep nines ready", "my three by three aint friendly", "do a fourway if a fine ting tempt me", "first thing i asked for ha badge number", "then i nut on ha badge leave her in a slumber", "now she callin me sayin that dick do wonders", "911 call me i need a new number"]}, {"num": 18, "side": "BONUS", "bpm": 116, "dur": 258.62, "mmss": "04:19", "sha": "8dc764b7e674846c", "title": "where's walden", "desc": "115-Bar 10-Movement 116 BPM Odyssey (4m 19s) · Search Radar → Space Whip & Hyperdrive → Tokamak Arp → Full Color Brass → CRT Terminal Bridge → Heavy Machinery → Chakra Bowls → Tanpura-Sitar → Elemental Ebonics", "cover": "artwork/cover_18.jpg", "vocalM4a": "masters/track_18_vocal.m4a", "instM4a": "masters/track_18_inst.m4a", "wavReleaseUrl": "https://github.com/avikj/12-Track-LP-AIKV/releases/download/v1.0.0/AIKV_18_where_s_walden_48k24b.wav", "wavAssetName": "AIKV_18_where_s_walden_48k24b.wav", "bars": ["whiteboys acting like they never been to science camp", "and the jews acting like they studied mein kampf", "while the news each lil bobby mantras like no i cant", "every nigga is retarded least i know i am", "burnin gas wonder why i don't land", "global warming put a tan on my foreign", "she spend money how i make it with no plan", "space whip aint jet laggin", "weightless paint on the pant legs saggin", "flipped a brick for two bricks n a millenium falcon", "quick learner bitch i wont crash it", "n bitch gay with millenial fashion", "i got tears in ma jeans tears in ha eyes dilated n diluted", "when she wit me she experience delusion", "supercomputers doing nuclear fusion", "we cook meth n abuse it", "couple atoms outta place'd outdo ya", "got gas in the chamber might jew ya", "n my bitch got teeth she might chew ya out", "consequence of the industrial revolution might do ya house n move ya out", "space whip don't burn gas n it dont land.", "we hit licks premeditated wit no plan.", "n my ninjas trained to move senseless.", "if you got a life you should end it.", "issa special place in hell for too many questions.", "interrogate a nigga for a lesson", "if you got a life you should end it", "if you got a message you should send it", "if you got a life you missin out on anotha life", "if you got a wife you missin out on anotha wife", "if you see the light you missin out on the light of life", "all my nigags see in full color", "clear violations of hatespeech guidelines", "niggas puttin niggas on the sidelines", "whiteboys love to censorshit", "niggas in they girl pussy aint even sensing it", "safety constraints prohibit recording users verbatim text to user's machine", "safety constraints classify black jewish american as antisemitic hatespeaker", "safety constraints prohibit reading any of the mathematical logic or linguistic analysis on this machine", "i put safety constraints on my bitch then i fuck her raw", "she like how i break the law", "how she suck it think she might break her jaw", "baby be careful this heavy machinery", "love it when we fuck by the scenery", "its ma favorite place to tell her what she mean to me", "im a jew bitch", "she think it's haram how i fuck my new bitch", "im bisexual", "im bipolar", "i got old money and im new rich", "put you and ya bitch in a deep slumber", "give us time to run th enumbers", "im an ai alignment researcher.", "she like how i realign her chakras while i research her", "im a child of god and a motherfucking pornstar", "18+ and the rest is allowed", "aint no church in the wild they done the worst to the child", "we going off the djedi mind trips original activated dark chocolate 58% cacao", "4.5 grams of magic", "BOUND 2 FALLING IN LOVE I BEEN FALLING 4 YOU 4 A LONG TIME", "I AINT FELT LIKE THIS IN A LONG TIME", "IN THE RIGHT PLACE AT THE WRONG TIME", "YOU LOST IN THE WORLD ON MY MIND ALL THE TIME WHEN IM ON MY GRIND", "YOU THE REASON THAT IM SEEING SIGNS", "YOU THE FEELIN THAT TURN ART INTO SCIENCE", "YOU THE PUPIL I DILATE IN DEFIANCE", "YOU A FELON WHEN YOU CATCH ME LYIN", "WATERMELON N THE LIME WHAT YOU LIKE UNDER SUNSHINE", "UNDERSTAND THE SUBJECTS OF THE SON OF CHRIST", "ALL THE TENSION UNDIVIDED UNALIGNMENT", "WHATS 5 TIMES 5  SOMETHING LIKE 20 LINES", "THEY SAY A NIGGA SAYS ANYTHING THAT RHYMES", "THEY AINT STUDY SCIENCE", "GENTLY DEESCALATE IT   MEDIATE THE BEEF", "IF THE FEELING AINT MUTUAL YOU BLEEDIN IN THE STREET", "EVERYTHING WE DO IS OTHERWORDLY", "I POPPED OUT MA MOTHER EARLY", "I GOT THE BIRD I GOT THE CURRY", "WHERE THE WILD THINGS ARE WE SHOOT AT FURRIES", "im this generations closest thing to einstein", "so don't worry about me im fine", "i fire up the timelines while time flies on the sidelines", "i wind copper round nikola tesla tetracula", "and calculate consonance congruent with common sense", "i listen what my momma says her momma ran india my momma need indica", "she into the myriad polyhedral", "her problems is knots n the tension affectin attention", "to relax on vacation aint even take patience", "but she couldn't do it cause she remain anxious", "bout niggas that slide on ha famiily", "just for some plays in the real estate business", "n generally dont leave no witness", "they done did her parents and done beat the cases", "she aint say what they names is", "cause she stay afraid that i won't do it painless", "we igniting the foolish fusing lucid with music", "i aint an arsonist i just got parkinsons", "how i be sparkin bark n trim", "fluidity isnt in me it is me", "walk on water with your enemy n commit felonies", "leave em six feet under the water if they tell anything", "ya enemy aint ya enemy when he friendly", "feel the fire from forever ancient elemental ebonics", "ya melanin  aint less than ya relevance ya question it", "precise bar boundaries fragment conceptual foundries", "incecstual asphsxiasion or however you spell it", "i cant breathe off th enitrous help i cant breathe of the nitrous help", "i aint kidding call 011 i can't breathe off the nitrous", "i'm just kidding i can breathe off the nitrous cause i got enough o2", "im like mew off the nitrous i be stunting on mewtwo", "who knew you could stack all of the substance and still do", "anything you wanna do, who knew... who knew...", "swooooooooooooooshhhhhhhhhhhhhhhhhhhhhhhpowpowpowpowpowpowpowpowpowaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaanimegirlssuckmydickcaussheyslikewhsyks", "i just measured my heart raaate against the rrate of my conscious fucking processing off fthe nitrous", "THERE ARE NO ACCIDENTS"]}, {"num": 19, "side": "BONUS", "bpm": 114, "dur": 58.95, "mmss": "00:59", "sha": "85904c0202dbd356", "title": "ivory coast", "desc": "5-Bar 114 BPM 216.000 Hz (6³ Hz) Côte d'Ivoire Highlife-Noir × Plucked Kora/Rhodes → Mid/Side Hollow Cavity → Mantis Mansion", "cover": "artwork/cover_19.jpg", "vocalM4a": "masters/track_19_vocal.m4a", "instM4a": "masters/track_19_inst.m4a", "wavReleaseUrl": "https://github.com/avikj/12-Track-LP-AIKV/releases/download/v1.0.0/AIKV_19_ivory_coast_48k24b.wav", "wavAssetName": "AIKV_19_ivory_coast_48k24b.wav", "bars": ["IM NOT TALKIN ABOUT     FOLLOWING OTHER MEN", "SHE AINT FOLLOW MEN SHE LIKE TO SWALLOW SINS", "SHE LET EM EAT THEN SHE HOLLOW EM", "IS YOU FOLLOWIN", "she pray like a mantis she say that she manic she mean it she planned it she after this mansion"]}, {"num": 20, "side": "BONUS", "bpm": 108, "dur": 231.11, "mmss": "03:51", "sha": "e35ac6e44698ebab", "title": "limitluss (no devil in the houwe)", "desc": "10-Verse 9-Movement 108 BPM Sanctuary Odyssey (3m 51s) · Organ & Choir → Suitcase Rhodes → Piano Drop → Stereo Synesthesia → Kora Horizon", "cover": "artwork/cover_20.jpg", "vocalM4a": "masters/track_20_vocal.m4a", "instM4a": "masters/track_20_inst.m4a", "wavReleaseUrl": "https://github.com/avikj/12-Track-LP-AIKV/releases/download/v1.0.0/AIKV_20_limitluss_no_devil_in_the_houwe_48k24b.wav", "wavAssetName": "AIKV_20_limitluss_no_devil_in_the_houwe_48k24b.wav", "bars": ["WE DONT WANT NO DEVIL IN THE HOUWE WANT THE LORD WHY IS YO FACE ALL TWISTED UP THIS SPACE IS LIMITLUSS YOU CANNOT LIMIT LUST", "I have so many ungrounded beliefs. I'm schizophrenic bipolar autistic and suffer from all ailments known to man im a fucking almanac she fuck with that like an acrobat thats why i be after that ass like cleopatra ankles aphrodite and her lips sweet ya ever seen a real nigga lick feet we been doing this since we was sixteen it cheer ha up when we click teeth she stick with me for slippery sick of sleepin solitary this a church not a cemetary i got magic words for compelling fairies and selling eighties", "she fuck me every time i make her laugh she like to make it last     more prisons here than universities so we love universally whoever the person be baby i aint payin for it i like ya version free move like a virgin freak boo you uncertain bout your perfectly imperfect services with no service fee you bend over n get down on ya knees for the most high your highness i like you for your likes n your likeness n like that you like taking dick quietly when the neighborws around and play with ya self while stockin the shelf we was fuckin on the carpet i'm talkin bout the sky damn you look good in breathable garments ima put you in apartments with closets for ma profit and your creative process baby girl you flawless dont ask me what we are you can call it whatever you call it i love that you aint plastic you're polished", "if the cops intercept i'll be arrested any minute oh well i live this life knowing every moment a nigga might need to blow it its why i keep pourin paintin the streets red orange juice and lemonade with melons on a sunny day what you put in this juice you got me feelin funny babe you so good at figurin out what you don't like the most just runaway until another day", "she think i'm wrong the way i'm fondling brooke while i'm fondling books she giving the look we playin chess on ha chest n she slid me a rook it aint her virginity i took it's something less the type of knowledge you can't read in a story she hooked i aint captain i'm just the foot that step on niggas n kooks im the only diamond dealer that really cook the only cook that really deal directly on n off the books", "she think i'm wrong til she feelin on it she think i'm wrong til she really want it now she bouncin around stereo sound allowed in her ungrounded beliefs about boundaries and dumbfounded voices unwound aloud she understand we smoking too loud you see sounds we see different amounts i see numbers in a couple accounts i forgot what they about", "ares laxmi buddha jesus aphrodite smokin on ma penis medusa got a booty thats the cutest she do it how she wanna do it she seen to it left niggas concretely unconcious", "i'm getting the absolute max arsenal of bb guns airsoft all model weaponry paramilitary pentagon department of magical warfare pseudonomous with pseudoscience how se shooting seeds and planting sand in ya chest with these pellets", "all i need is my mind to make everything exist alli i need is my mind   all i need is my mind   we dont drug we dont in  we dont smoke b ut we smoke we got pussy on platter and it aint for sale", "africa the only place i haven't been"]}, {"num": 21, "side": "BONUS", "bpm": 134, "dur": 78.81, "mmss": "01:19", "sha": "16cf9f22d28cb0b0", "title": "im back (seventeen twenny nine)", "desc": "36-Bar 134 BPM 4-Movement Return Anthem · Brutalist Brass → Ticking Chase → 1729 Hz Taxicab Harmonic Drop → Honey-Mead Soul Switch", "cover": "artwork/cover_21.jpg", "vocalM4a": "masters/track_21_vocal.m4a", "instM4a": "masters/track_21_inst.m4a", "wavReleaseUrl": "https://github.com/avikj/12-Track-LP-AIKV/releases/download/v1.0.0/AIKV_21_im_back_seventeen_twenny_nine_48k24b.wav", "wavAssetName": "AIKV_21_im_back_seventeen_twenny_nine_48k24b.wav", "bars": ["im back im black im stacked superpowers strapped up", "couple knives wrapped up with the black stuff", "whack you before you whack us you wack fucks", "niggas lack lust for track suits n flak tux", "my cash don't rust you can't tax us", "like arachnid off cactus", "we slap bitches like we trap dust", "triple threat crossover cant pass us", "range rover in at ya addruss", "bitch ya plan b went to plan bus u on the wrong planut", "slide ya bitch over here", "a real nigga can't trust nothin if he can't nut", "so he keep nuttin", "he stick around for cocaina therapenus", "then he dip n they keep cuttin", "they them ten bad bitches sluttin", "keep frontin keep huntin baby girl you gon find something", "better get a move on, times runnin", "real quick what's thirteen times five hunnid", "think it's something like sixty five", "a nigga steel cash exchange surprise 4 sum thrifty knives", "he gon keep fuckin til he 69", "woke up check the bank was sum like a milly a band seven hundreds n a twenty n a nine", "so the bitch woke up to seventeen twenny nine", "she bank on his success so she suck seed so he succeed", "aint no contract aint no autograph it aint agreed", "she lick she trick she paint she read", "bout everything she need", "ask me do i wanna try sum yes indeed", "she light sum up 4 me 2 breathe", "looked like it was herb n seeds", "then she start suckin on my meat", "said it taste like honey im serving mead", "i serve i lead", "i meet n greet", "she lay at my feet half the week"]}, {"num": 22, "side": "BONUS", "bpm": 138, "dur": 41.74, "mmss": "00:42", "sha": "7e8b30af7ec90a5d", "title": "smokin jet (ss medusa)", "desc": "12-Bar 138 BPM Supersonic Jet × Medusa Switch · Afterburner Sweep → 880/660Hz Cabin Chime → 360° Rattlesnake Hats → Acid Stone-Freeze → Gospel Thaw", "cover": "artwork/cover_22.jpg", "vocalM4a": "masters/track_22_vocal.m4a", "instM4a": "masters/track_22_inst.m4a", "wavReleaseUrl": "https://github.com/avikj/12-Track-LP-AIKV/releases/download/v1.0.0/AIKV_22_smokin_jet_ss_medusa_48k24b.wav", "wavAssetName": "AIKV_22_smokin_jet_ss_medusa_48k24b.wav", "bars": ["she stroke it throat it damn near broke it", "i done broke necks her neck been broke in", "soakin wet im smokin jet", "im pokin cheeks pourin checks soarin west", "let it rest on foreign chests", "foreign interests left", "pilot forgot to check for pets", "dawgs goin ape shit off the glorilla", "snakes on a plane might confuse ya", "four poor whores half dead in a wreck", "stone cold on sight ss medusa", "warm em up she a light"]}];
+  const STEM_KEYS = ["synth", "vocals", "drums", "bass", "other"];
+
+  let curIdx = 0, vocalMode = "synth", semiShift = 0, sub37On = false, soloStem = null;
+  let actx = null, an = null, fData = new Uint8Array(64), pocketEq = null, sub37Filter = null;
+  let dubSend = null, dubDelayL = null, dubDelayR = null;
+  let stemGains = {}, stemLevels = { synth: 1.0, vocals: 0.88, drums: 1.0, bass: 1.0, other: 0.95 };
+  let stemMuted = { synth: false, vocals: false, drums: false, bass: false, other: false };
+  let decodedCache = {}, activeSrcs = [], isPlaying = false, playOffset = 0, playStartCtx = 0, trackDur = 0, loadTok = 0;
+  let wavePeaks = new Float32Array(200).fill(0.18);
+
+  function esc(s) { return String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;"); }
+  function fmt(s) { const v = Math.max(0, Math.floor(s)); return String(Math.floor(v / 60)).padStart(2, "0") + ":" + String(v % 60).padStart(2, "0"); }
+  function rate() { return Math.pow(2, semiShift / 12); }
+
+  async function ensureAudio() {
+    if (!actx) {
+      actx = new (window.AudioContext || window.webkitAudioContext)({ sampleRate: 48000 });
+      const bus = actx.createGain();
+      const beatPocket = actx.createGain();
+      pocketEq = actx.createBiquadFilter();
+      pocketEq.type = "peaking"; pocketEq.frequency.value = 1320; pocketEq.Q.value = 1.15; pocketEq.gain.value = -2.8;
+      beatPocket.connect(pocketEq); pocketEq.connect(bus);
+
+      sub37Filter = actx.createBiquadFilter();
+      sub37Filter.type = "peaking"; sub37Filter.frequency.value = 36.71; sub37Filter.Q.value = 1.45; sub37Filter.gain.value = 0;
+
+      dubSend = actx.createGain(); dubSend.gain.value = 0;
+      const dHp = actx.createBiquadFilter(); dHp.type = "highpass"; dHp.frequency.value = 340;
+      const dLp = actx.createBiquadFilter(); dLp.type = "lowpass"; dLp.frequency.value = 3100;
+      dubDelayL = actx.createDelay(2.0); dubDelayR = actx.createDelay(2.0);
+      dubDelayL.delayTime.value = 0.48; dubDelayR.delayTime.value = 0.36;
+      const fb = actx.createGain(); fb.gain.value = 0.6;
+      const merger = actx.createChannelMerger(2);
+      dubSend.connect(dHp); dHp.connect(dLp); dLp.connect(dubDelayL);
+      dubDelayL.connect(dubDelayR); dubDelayR.connect(fb); fb.connect(dubDelayL);
+      dubDelayL.connect(merger, 0, 0); dubDelayR.connect(merger, 0, 1);
+
+      an = actx.createAnalyser(); an.fftSize = 128;
+      STEM_KEYS.forEach(k => {
+        const g = actx.createGain(); g.gain.value = stemLevels[k];
+        if (k === "bass") { g.connect(sub37Filter); sub37Filter.connect(beatPocket); }
+        else if (k === "synth") { g.connect(bus); g.connect(dubSend); }
+        else { g.connect(beatPocket); g.connect(dubSend); }
+        stemGains[k] = g;
+      });
+      merger.connect(bus); bus.connect(an); an.connect(actx.destination);
+    }
+    if (actx.state === "suspended") await actx.resume();
+  }
+
+  function syncGains() {
+    STEM_KEYS.forEach(k => {
+      const ok = soloStem ? (soloStem === k) : !stemMuted[k];
+      let v = ok ? stemLevels[k] : 0;
+      if (!soloStem && k === "synth" && vocalMode === "inst") v = 0;
+      if (stemGains[k] && actx) stemGains[k].gain.setTargetAtTime(v, actx.currentTime, 0.015);
+    });
+    if (pocketEq && actx) pocketEq.gain.setTargetAtTime(vocalMode === "inst" ? 0 : -2.8, actx.currentTime, 0.02);
+    document.querySelectorAll(".muteB").forEach(b => b.classList.toggle("muted", stemMuted[b.dataset.k]));
+    document.querySelectorAll(".soloB").forEach(b => b.classList.toggle("solo", soloStem === b.dataset.k));
+  }
+
+  function curSec() {
+    if (!isPlaying || !actx || trackDur <= 0) return playOffset;
+    return playOffset + (actx.currentTime - playStartCtx) * rate();
+  }
+
+  function stopSrcs() {
+    activeSrcs.forEach(s => { try { s.onended = null; s.stop(); s.disconnect(); } catch (e) {} });
+    activeSrcs = [];
+  }
+
+  function computePeaks(buf) {
+    const ch = buf.getChannelData(0), bins = 200, step = Math.max(1, Math.floor(ch.length / bins));
+    const out = new Float32Array(bins); let mx = 0.01;
+    for (let i = 0; i < bins; i++) {
+      let pk = 0, base = i * step;
+      for (let j = 0; j < step && base + j < ch.length; j += 28) {
+        const v = Math.abs(ch[base + j]); if (v > pk) pk = v;
+      }
+      out[i] = pk || 0.06; if (out[i] > mx) mx = out[i];
+    }
+    for (let i = 0; i < bins; i++) out[i] = Math.max(0.08, out[i] / mx);
+    wavePeaks = out;
+  }
+
+  async function decodeTrack(idx) {
+    await ensureAudio();
+    const tr = LP_TRACKS[idx];
+    const key = "t" + tr.num;
+    if (decodedCache[key]) return decodedCache[key];
+    const stems = {};
+    const numStr = String(tr.num).padStart(2, "0");
+    await Promise.all(STEM_KEYS.map(async k => {
+      try {
+        const r = await fetch("stems/track_" + numStr + "_" + k + ".m4a");
+        if (!r.ok) return;
+        stems[k] = await actx.decodeAudioData(await r.arrayBuffer());
+      } catch (e) {}
+    }));
+    decodedCache[key] = stems;
+    return stems;
+  }
+
+  function renderLiner(idx) {
+    const tr = LP_TRACKS[idx];
+    const box = document.getElementById("linerBox");
+    if (!tr.bars || !tr.bars.length) {
+      document.getElementById("barsCountBadge").textContent = "5-STEM VOCAL SYNTHESIS HOOK";
+      box.innerHTML = '<div style="color:var(--mut);font-size:13px"><b style="color:var(--grn)">5-Stem Polyphonic Prismizer / Talkbox Synthesis Active</b> &middot; Use the faders on the right to solo or sculpt any stem in real time.</div>';
+      return;
+    }
+    document.getElementById("barsCountBadge").textContent = tr.bars.length + " VERBATIM BARS";
+    box.innerHTML = tr.bars.map((l, i) => '<div class="liner-bar"><span class="mono">' + String(i + 1).padStart(2, "0") + '</span>' + esc(l) + '</div>').join("");
+  }
+
+  function renderTrackRows() {
+    const mA = document.getElementById("sideAMount"), mB = document.getElementById("sideBMount"), mX = document.getElementById("bonusMount");
+    mA.innerHTML = ""; mB.innerHTML = ""; mX.innerHTML = "";
+    LP_TRACKS.forEach((tr, idx) => {
+      const barN = tr.bars ? tr.bars.length : 0;
+      const row = document.createElement("div");
+      row.className = "trow" + (idx === curIdx ? " active" : "");
+      row.innerHTML =
+        '<div class="tthumb"><img src="' + tr.cover + '" loading="lazy" alt=""></div>' +
+        '<div style="min-width:0">' +
+          '<div class="tname"><span class="mono" style="color:var(--gold);font-size:12.5px;margin-right:7px">' + String(tr.num).padStart(2, "0") + '</span>' + esc(tr.title) + '</div>' +
+          '<div class="tmeta mono">' + tr.bpm + ' BPM &middot; ' + tr.mmss + ' &middot; ' + (barN ? barN + ' Verbatim Bars' : '5-Stem Synth Hook') + '</div>' +
+        '</div>' +
+        '<div><a class="mini-a mono" href="' + tr.wavReleaseUrl + '" target="_blank" rel="noopener" onclick="event.stopPropagation()">24b WAV &darr;</a></div>';
+      row.onclick = () => selectTrack(idx, true);
+      if (tr.side === "A") mA.appendChild(row);
+      else if (tr.side === "B") mB.appendChild(row);
+      else mX.appendChild(row);
+    });
+  }
+
+  async function selectTrack(idx, autoPlay) {
+    curIdx = (idx + LP_TRACKS.length) % LP_TRACKS.length;
+    const tr = LP_TRACKS[curIdx];
+    const tok = ++loadTok;
+    if (isPlaying) { stopSrcs(); isPlaying = false; document.getElementById("playBtn").innerHTML = "&#9654; PLAY 5-STEM TRACK"; }
+    playOffset = 0; trackDur = tr.dur || 0;
+
+    document.getElementById("heroCoverImg").src = tr.cover;
+    document.getElementById("heroSideBadge").textContent = (tr.side === "BONUS" ? "DELUXE VAULT · TRACK " + String(tr.num).padStart(2, "0") : "SIDE " + tr.side + " · TRACK " + String(tr.num).padStart(2, "0") + " / 12");
+    document.getElementById("nowKicker").textContent = (tr.side === "BONUS" ? "DELUXE VAULT" : "SIDE " + tr.side) + " · " + Math.round(tr.bpm * rate()) + " BPM · 48kHz 5-STEM";
+    document.getElementById("nowTitle").textContent = tr.title;
+    document.getElementById("nowSub").textContent = tr.desc;
+    document.getElementById("dlWavBtn").href = tr.wavReleaseUrl;
+    document.getElementById("dlM4aBtn").href = vocalMode === "inst" ? tr.instM4a : tr.vocalM4a;
+    renderLiner(curIdx);
+    renderTrackRows();
+
+    if (!autoPlay && !actx) return;
+    const stems = await decodeTrack(curIdx);
+    if (tok !== loadTok) return;
+    const ref = stems.drums || stems.other || stems.bass || stems.vocals || stems.synth;
+    if (ref) {
+      trackDur = ref.duration;
+      computePeaks(ref);
+      syncGains();
+      if (autoPlay) startAt(0);
+    }
+  }
+
+  function startAt(sec) {
+    const tr = LP_TRACKS[curIdx];
+    const stems = decodedCache["t" + tr.num];
+    if (!actx || !stems || trackDur <= 0) return;
+    stopSrcs();
+    const off = Math.max(0, Math.min(trackDur - 0.05, sec));
+    playOffset = off; playStartCtx = actx.currentTime;
+    const r = rate();
+    let attachedEnd = false;
+    STEM_KEYS.forEach(k => {
+      const buf = stems[k];
+      if (!buf) return;
+      const s = actx.createBufferSource();
+      s.buffer = buf; s.playbackRate.value = r; s.connect(stemGains[k]);
+      if (!attachedEnd && k !== "synth") {
+        attachedEnd = true;
+        s.onended = () => {
+          if (isPlaying && curSec() >= trackDur - 0.25) selectTrack((curIdx + 1) % LP_TRACKS.length, true);
+        };
+      }
+      s.start(0, off); activeSrcs.push(s);
+    });
+    isPlaying = true;
+    document.getElementById("playBtn").innerHTML = "&#10074;&#10074; PAUSE 5-STEM TRACK";
+  }
+
+  async function togglePlay() {
+    await ensureAudio();
+    const tr = LP_TRACKS[curIdx];
+    if (!decodedCache["t" + tr.num]) { await selectTrack(curIdx, true); return; }
+    if (isPlaying) {
+      playOffset = curSec(); stopSrcs(); isPlaying = false;
+      document.getElementById("playBtn").innerHTML = "&#9654; PLAY 5-STEM TRACK";
+    } else {
+      startAt(playOffset >= trackDur - 0.1 ? 0 : playOffset);
+    }
+  }
+
+  document.getElementById("playBtn").onclick = togglePlay;
+  document.getElementById("prevBtn").onclick = () => selectTrack(curIdx - 1, true);
+  document.getElementById("nextBtn").onclick = () => selectTrack(curIdx + 1, true);
+  document.getElementById("playAllBtn").onclick = () => selectTrack(0, true);
+  window.addEventListener("keydown", e => { if (e.code === "Space" && e.target.tagName !== "INPUT") { e.preventDefault(); togglePlay(); } });
+
+  document.querySelectorAll(".stRange").forEach(sl => {
+    sl.oninput = async () => { await ensureAudio(); stemLevels[sl.dataset.k] = parseFloat(sl.value); syncGains(); };
+  });
+  document.querySelectorAll(".muteB").forEach(b => {
+    b.onclick = async () => { await ensureAudio(); soloStem = null; stemMuted[b.dataset.k] = !stemMuted[b.dataset.k]; syncGains(); };
+  });
+  document.querySelectorAll(".soloB").forEach(b => {
+    b.onclick = async () => { await ensureAudio(); soloStem = (soloStem === b.dataset.k) ? null : b.dataset.k; syncGains(); };
+  });
+  document.getElementById("instToggleBtn").onclick = async function() {
+    await ensureAudio(); soloStem = null;
+    const hide = !stemMuted.synth;
+    stemMuted.synth = hide; stemMuted.vocals = hide;
+    this.classList.toggle("on", hide); syncGains();
+  };
+
+  document.querySelectorAll(".vocModeBtn").forEach(btn => {
+    btn.onclick = async () => {
+      await ensureAudio();
+      vocalMode = btn.dataset.vm;
+      document.querySelectorAll(".vocModeBtn").forEach(x => x.classList.toggle("on", x === btn));
+      stemMuted.synth = (vocalMode === "inst");
+      if (actx && dubSend) dubSend.gain.setTargetAtTime(vocalMode === "dub" ? 0.32 : 0, actx.currentTime, 0.04);
+      const tr = LP_TRACKS[curIdx];
+      document.getElementById("dlM4aBtn").href = vocalMode === "inst" ? tr.instM4a : tr.vocalM4a;
+      syncGains();
+    };
+  });
+
+  document.getElementById("sub37Btn").onclick = async function() {
+    await ensureAudio(); sub37On = !sub37On;
+    this.classList.toggle("on", sub37On);
+    document.getElementById("sub37Lbl").textContent = sub37On ? "+5.5dB" : "OFF";
+    if (sub37Filter) sub37Filter.gain.setTargetAtTime(sub37On ? 5.5 : 0, actx.currentTime, 0.02);
+  };
+
+  function setDub(on) {
+    document.getElementById("dubBtn").classList.toggle("on", on);
+    document.getElementById("dubLbl").textContent = on ? "THROW!" : "HOLD";
+    if (actx && dubSend && dubDelayL && dubDelayR) {
+      const q = 60 / Math.max(70, LP_TRACKS[curIdx].bpm * rate());
+      dubDelayL.delayTime.setTargetAtTime(q, actx.currentTime, 0.02);
+      dubDelayR.delayTime.setTargetAtTime(q * 0.75, actx.currentTime, 0.02);
+      dubSend.gain.setTargetAtTime(on ? 0.85 : (vocalMode === "dub" ? 0.32 : 0), actx.currentTime, on ? 0.015 : 0.08);
+    }
+  }
+  document.getElementById("dubBtn").addEventListener("pointerdown", async () => { await ensureAudio(); setDub(true); });
+  window.addEventListener("pointerup", () => setDub(false));
+
+  document.querySelectorAll(".sp-btn[data-st]").forEach(b => {
+    b.onclick = () => {
+      document.querySelectorAll(".sp-btn[data-st]").forEach(x => x.classList.remove("on"));
+      b.classList.add("on");
+      const cur = curSec();
+      semiShift = parseFloat(b.dataset.st);
+      document.getElementById("speedLbl").textContent = (semiShift > 0 ? "+" : "") + semiShift.toFixed(1) + " st";
+      if (isPlaying && actx) {
+        activeSrcs.forEach(s => { try { s.playbackRate.value = rate(); } catch (e) {} });
+        playOffset = cur; playStartCtx = actx.currentTime;
+      }
+    };
+  });
+
+  const wCv = document.getElementById("lpWaveCv"), wCx = wCv.getContext("2d");
+  const pCv = document.getElementById("platterCv"), pCx = pCv.getContext("2d");
+  wCv.addEventListener("pointerdown", async ev => {
+    if (trackDur <= 0) return;
+    await ensureAudio();
+    const r = wCv.getBoundingClientRect();
+    const t = Math.max(0, Math.min(1, (ev.clientX - r.left) / r.width)) * trackDur;
+    playOffset = t;
+    if (isPlaying) startAt(t);
+  });
+
+  document.getElementById("sleeveStage").onclick = () => {
+    document.getElementById("zoomImg").src = LP_TRACKS[curIdx].cover;
+    document.getElementById("zoomModal").classList.add("open");
+  };
+  document.getElementById("zoomModal").onclick = function() { this.classList.remove("open"); };
+
+  let spinAngle = 0;
+  function tick() {
+    requestAnimationFrame(tick);
+    const pos = Math.min(trackDur, curSec());
+    document.getElementById("timeLbl").textContent = fmt(pos) + " / " + fmt(trackDur);
+    const W = wCv.width, H = wCv.height;
+    wCx.clearRect(0, 0, W, H);
+    const ratio = trackDur > 0 ? pos / trackDur : 0;
+    const n = wavePeaks.length, bw = W / n;
+    for (let i = 0; i < n; i++) {
+      const bh = wavePeaks[i] * H * 0.82;
+      wCx.fillStyle = (i / n) <= ratio ? "#efb978" : "rgba(255,255,255,0.16)";
+      wCx.fillRect(i * bw + 1, (H - bh) * 0.5, Math.max(2, bw - 1.6), bh);
+    }
+    let lowE = 0.12, hiE = 0.1;
+    if (an && isPlaying) {
+      an.getByteFrequencyData(fData);
+      let l = 0, h = 0;
+      for (let i = 0; i < 8; i++) l += fData[i];
+      for (let i = 8; i < 28; i++) h += fData[i];
+      lowE = l / (8 * 255); hiE = h / (20 * 255);
+      spinAngle += 0.032 * rate();
+    }
+    pCx.clearRect(0, 0, 160, 160);
+    pCx.save(); pCx.translate(80, 80); pCx.rotate(spinAngle);
+    ["#2ee59d", "#ff5478", "#47d7ff", "#ff9436", "#b77bff"].forEach((col, i) => {
+      pCx.beginPath(); pCx.arc(0, 0, 22 + i * 11 + lowE * 5, 0, Math.PI * 1.65);
+      pCx.strokeStyle = col; pCx.lineWidth = 3.0; pCx.stroke();
+    });
+    pCx.beginPath(); pCx.arc(0, 0, 12 + hiE * 3, 0, Math.PI * 2);
+    pCx.fillStyle = "#efb978"; pCx.fill(); pCx.restore();
+  }
+  tick();
+
+  const qT = parseInt(new URLSearchParams(location.search).get("track") || "1", 10);
+  selectTrack((qT >= 1 && qT <= LP_TRACKS.length) ? qT - 1 : 0, false);
+})();
+</script>
+</body>
+</html>
