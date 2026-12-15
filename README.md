@@ -32,7 +32,7 @@
 | **11** | `B` | **Ocean eyes** | `104` | `00:55` | [8 bars](lyrics/track_11.txt) | [▶ Spin](https://avikj.github.io/12-Track-LP-AIKV/?track=11) | [`48k/24b WAV ↓`](https://github.com/avikj/12-Track-LP-AIKV/releases/download/v1.0.0/AIKV_11_Ocean_eyes_48k24b.wav) |
 | **12** | `B` | **restless** | `144` | `00:47` | [12 bars](lyrics/track_12.txt) | [▶ Spin](https://avikj.github.io/12-Track-LP-AIKV/?track=12) | [`48k/24b WAV ↓`](https://github.com/avikj/12-Track-LP-AIKV/releases/download/v1.0.0/AIKV_12_restless_48k24b.wav) |
 
-## II. Deluxe Bonus Vault (`Tracks 13–22`)
+## II. Deluxe Bonus Vault (`Tracks 13–23`) & [Live Master Songbook](https://avikj.github.io/12-Track-LP-AIKV/songbook.html)
 
 | # | Edition | Track | BPM | Time | Verbatim Lyrics | Web Gatefold | 48kHz / 24-Bit WAV Master |
 | :-: | :-: | :--- | :-: | :-: | :-: | :-: | :-: |
@@ -46,6 +46,7 @@
 | **20** | `DELUXE` | **limitluss (no devil in the houwe)** | `108` | `03:51` | [10 bars](lyrics/track_20.txt) | [▶ Spin](https://avikj.github.io/12-Track-LP-AIKV/?track=20) | [`48k/24b WAV ↓`](https://github.com/avikj/12-Track-LP-AIKV/releases/download/v1.0.0/AIKV_20_limitluss_no_devil_in_the_houwe_48k24b.wav) |
 | **21** | `DELUXE` | **im back (seventeen twenny nine)** | `134` | `01:19` | [36 bars](lyrics/track_21.txt) | [▶ Spin](https://avikj.github.io/12-Track-LP-AIKV/?track=21) | [`48k/24b WAV ↓`](https://github.com/avikj/12-Track-LP-AIKV/releases/download/v1.0.0/AIKV_21_im_back_seventeen_twenny_nine_48k24b.wav) |
 | **22** | `DELUXE` | **smokin jet (ss medusa)** | `138` | `00:42` | [12 bars](lyrics/track_22.txt) | [▶ Spin](https://avikj.github.io/12-Track-LP-AIKV/?track=22) | [`48k/24b WAV ↓`](https://github.com/avikj/12-Track-LP-AIKV/releases/download/v1.0.0/AIKV_22_smokin_jet_ss_medusa_48k24b.wav) |
+| **23** | `DELUXE` | **where they aint been (blow theses)** | `132` | `03:21` | [105 bars](lyrics/track_23.txt) | [▶ Spin](https://avikj.github.io/12-Track-LP-AIKV/?track=23) | [`48k/24b WAV ↓`](https://github.com/avikj/12-Track-LP-AIKV/releases/download/v1.0.0/AIKV_23_where_they_aint_been_48k24b.wav) |
 
 ---
 
