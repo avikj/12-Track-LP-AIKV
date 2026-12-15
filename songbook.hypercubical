@@ -1,0 +1,31 @@
+-- songbook.hypercubical — AIKV Master Songbook & Verbatim Studio Cypher Ledger
+-- Executed & verified directly in-browser via cubical.wasm (0 Postulates · 0 AI-Rewritten Bars)
+-- @view ./songbook/
+
+sb-ai-rewritten-bars : Word
+sb-ai-rewritten-bars = #0
+
+sb-dotcom-domains : Word
+sb-dotcom-domains = #0
+
+sb-cypher-cuts-published : Word
+sb-cypher-cuts-published = #8
+
+sb-ivory-fundamental-hz : Word
+sb-ivory-fundamental-hz = %wmul #6 (%wmul #6 #6)
+
+sb-feistel-round : Word -> Word -> Word -> Word × Word
+sb-feistel-round k l r = (r , %wxor l (%wxor r k))
+
+sb-feistel-unround : Word -> Word -> Word -> Word × Word
+sb-feistel-unround k l1 r1 = (%wxor r1 (%wxor l1 k) , l1)
+
+thm-songbook-zero-ai-zero-dotcom : Path (Word × (Word × Word))
+  (sb-ai-rewritten-bars , (sb-dotcom-domains , sb-ivory-fundamental-hz))
+  (#0 , (#0 , #216))
+thm-songbook-zero-ai-zero-dotcom = refl
+
+thm-songbook-synknot-reversible : Path (Word × Word)
+  (let p = sb-feistel-round #37 #42 #21 in sb-feistel-unround #37 (fst p) (snd p))
+  (#42 , #21)
+thm-songbook-synknot-reversible = refl

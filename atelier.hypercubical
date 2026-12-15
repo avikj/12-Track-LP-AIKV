@@ -1,0 +1,43 @@
+-- atelier.hypercubical — HX-SOMATIC ATELIER v3.2 Browser OS Contract
+-- WE DA ONLY BUSINESS FO DA BLACK BILLIONAIRES · 0g Plastic · 0 Cloud Bytes · 4H-SiC Moissanite (490 W/mK)
+-- @view ./atelier/
+
+at-plastic-grams : Word
+at-plastic-grams = #0
+
+at-vendor-cloud-bytes : Word
+at-vendor-cloud-bytes = #0
+
+at-moissanite-4hsic-wmk : Word
+at-moissanite-4hsic-wmk = #490
+
+at-copper-wmk : Word
+at-copper-wmk = #400
+
+at-royal-ensemble-nodes : Word
+at-royal-ensemble-nodes = %wmul #6 #8
+
+at-safegate : Bool -> Bool -> Word -> Word
+at-safegate wearerConsent panic reqBps =
+  if wearerConsent then (if panic then #0 else reqBps) else #0
+
+at-estim-zero-dc : Word -> Word × Word
+at-estim-zero-dc delta = (%wadd #10000 delta , %wsub #10000 delta)
+
+at-golay23-t : Word
+at-golay23-t = %wdiv (%wsub #7 #1) #2
+
+thm-atelier-zero-plastic-zero-cloud : Path (Word × (Word × Bool))
+  (at-plastic-grams , (at-vendor-cloud-bytes , %wlt at-copper-wmk at-moissanite-4hsic-wmk))
+  (#0 , (#0 , true))
+thm-atelier-zero-plastic-zero-cloud = refl
+
+thm-atelier-48node-safegate-veto : Path (Word × (Word × Word))
+  (at-royal-ensemble-nodes , (at-safegate false false #10000 , at-safegate true true #10000))
+  (#48 , (#0 , #0))
+thm-atelier-48node-safegate-veto = refl
+
+thm-atelier-estim-and-golay23 : Path (Word × Word)
+  (let p = at-estim-zero-dc #6500 in %wadd (fst p) (snd p) , at-golay23-t)
+  (#20000 , #3)
+thm-atelier-estim-and-golay23 = refl

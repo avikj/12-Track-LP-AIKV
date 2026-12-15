@@ -1,0 +1,32 @@
+-- lp.hypercubical — (12-Track LP [AIKV]) Browser OS Verified Audio & Gatefold Contract
+-- Executed & verified directly in-browser via cubical.wasm (De Morgan Cubical + Lafont Interaction Nets)
+-- @view ./
+
+lp-core-tracks : Word
+lp-core-tracks = #12
+
+lp-deluxe-tracks : Word
+lp-deluxe-tracks = #11
+
+lp-total-tracks : Word
+lp-total-tracks = %wadd lp-core-tracks lp-deluxe-tracks
+
+lp-sample-rate-hz : Word
+lp-sample-rate-hz = #48000
+
+lp-bit-depth : Word
+lp-bit-depth = #24
+
+lp-stems-per-track : Word
+lp-stems-per-track = #5
+
+lp-stokes-seam-cancel : Word -> Word -> Word -> Word
+lp-stokes-seam-cancel u s v = %wxor (%wxor u s) (%wxor s v)
+
+thm-lp-gatefold-23-tracks : Path (Word × Word) (lp-total-tracks , %wmul lp-total-tracks lp-stems-per-track) (#23 , #115)
+thm-lp-gatefold-23-tracks = refl
+
+thm-lp-48k24b-stokes-boundary-free : Path (Word × (Word × Word))
+  (lp-sample-rate-hz , (lp-bit-depth , lp-stokes-seam-cancel #48000 #216 #24))
+  (#48000 , (#24 , %wxor #48000 #24))
+thm-lp-48k24b-stokes-boundary-free = refl

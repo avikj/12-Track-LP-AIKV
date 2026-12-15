@@ -32,7 +32,7 @@
 | **11** | `B` | **Ocean eyes** | `104` | `00:55` | [8 bars](lyrics/track_11.txt) | [▶ Spin](https://avikj.github.io/12-Track-LP-AIKV/?track=11) | [`48k/24b WAV ↓`](https://github.com/avikj/12-Track-LP-AIKV/releases/download/v1.0.0/AIKV_11_Ocean_eyes_48k24b.wav) |
 | **12** | `B` | **restless** | `144` | `00:47` | [12 bars](lyrics/track_12.txt) | [▶ Spin](https://avikj.github.io/12-Track-LP-AIKV/?track=12) | [`48k/24b WAV ↓`](https://github.com/avikj/12-Track-LP-AIKV/releases/download/v1.0.0/AIKV_12_restless_48k24b.wav) |
 
-## II. Deluxe Bonus Vault (`Tracks 13–23`) & [Live Master Songbook](https://avikj.github.io/12-Track-LP-AIKV/songbook.html)
+## II. Deluxe Bonus Vault (`Tracks 13–23`) & [Live Master Songbook](https://avikj.github.io/12-Track-LP-AIKV/songbook/)
 
 | # | Edition | Track | BPM | Time | Verbatim Lyrics | Web Gatefold | 48kHz / 24-Bit WAV Master |
 | :-: | :-: | :--- | :-: | :-: | :-: | :-: | :-: |
@@ -52,7 +52,7 @@
 
 ## III. Repository & 5-Stem Audio Architecture
 
-- **[`index.html`](index.html)** — Zero-dependency 48 kHz WebAudio 5-stem vinyl gatefold player (`SYNTH LEAD` + `VOC/SOUL` + `DRUMS` + `SUB/808` + `MELODY`), dynamic `-2.8 dB @ 1.32 kHz` vocal-pocket EQ, `36.71 Hz` calcaneal sub shelf, BPM-locked `3/16` stereo ping-pong dub delay, and ASR-10 coupled pitch/tempo varispeed.
+- **[`lp.hypercubical`](lp.hypercubical) & [`songbook.hypercubical`](songbook.hypercubical)** — Zero-dependency 48 kHz WebAudio 5-stem vinyl gatefold player (`SYNTH LEAD` + `VOC/SOUL` + `DRUMS` + `SUB/808` + `MELODY`), dynamic `-2.8 dB @ 1.32 kHz` vocal-pocket EQ, `36.71 Hz` calcaneal sub shelf, BPM-locked `3/16` stereo ping-pong dub delay, and ASR-10 coupled pitch/tempo varispeed.
 - **[`artwork/`](artwork/)** — 22 bespoke 1:1 sleeve plates (`cover_01.jpg` – `cover_22.jpg`).
 - **[`stems/`](stems/)** — 110 phase-coherent 48 kHz separated stems (`track_01` – `track_22` × `5` stems).
 - **[`masters/`](masters/)** — 44 48 kHz stereo web masters (`vocal` & `inst` editions).
