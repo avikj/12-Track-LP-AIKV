@@ -1,62 +1,65 @@
-# (12-Track LP [AIKV])
+# AIKV — Complete 44-Track Omnibus Anthology (`aikv`)
 
-**Artist:** [`aikv`](https://soundcloud.com/aikv) · **Interactive 5-Stem Vinyl Gatefold:** [**`https://avikj.github.io/12-Track-LP-AIKV/`**](https://avikj.github.io/12-Track-LP-AIKV/) · **Master Format:** `48 kHz / 24-Bit Separated 5-Stem PCM`
+- **Interactive Multi-Channel Web Gatefold (44 Studio Masters · `65m 08s` · `48 kHz`):** <https://avikj.github.io/12-Track-LP-AIKV/>
+- **Master Verbatim Songbook (44 Tracks + 77 Checked `.hypercubical` Studio Stream Events):** <https://avikj.github.io/12-Track-LP-AIKV/songbook/>
+- **Somatic Atelier (Browser-OS Verified):** <https://avikj.github.io/12-Track-LP-AIKV/atelier/>
+- **Lossless `48 kHz / 24-Bit` WAV Masters Vault:** <https://github.com/avikj/12-Track-LP-AIKV/releases/tag/v1.0.0>
 
-<p align="center">
-  <a href="https://avikj.github.io/12-Track-LP-AIKV/">
-    <img src="artwork/cover_01.jpg" width="23%" alt="01"/>
-    <img src="artwork/cover_06.jpg" width="23%" alt="06"/>
-    <img src="artwork/cover_08.jpg" width="23%" alt="08"/>
-    <img src="artwork/cover_10.jpg" width="23%" alt="10"/>
-  </a>
-</p>
+## Architecture & Browser-OS `.hypercubical` Verification
 
-> **100% Verbatim Human Lyrics (`0%` AI-Written Bars)** · **12 Core LP Cuts (`12:40`)** + **10 Deluxe Vault Cuts (`28:27` total, `391` verbatim bars)** · Live in-browser **5-Stem Console** (`SYNTH LEAD`, `VOC/SOUL`, `DRUMS`, `SUB/808`, `MELODY`), **3-Mode Vocal Switcher** (`SYNTH VOCALS` · `INSTRUMENTAL POCKET` · `BOTH // CRAZY SYNTHESIS`), **ASR-10 Varispeed**, **`36.71 Hz` Sub**, and **`3/16` Tape Dub Throw**.
+Every view in this repository executes in-browser against [`cubical.wasm`](cubical.wasm) (`De Morgan Cubical Type Theory + Lafont Principal-Port Interaction Nets`, `0` postulates):
 
----
+- [`lp.hypercubical`](lp.hypercubical) — Verifies the 44-track multi-channel Omnibus projection (`44 × 5 = 220` channel views @ `48,000 Hz / 24-bit`) and discrete Stokes seam cancellation (`thm-lp-omnibus-44-tracks = refl`, `thm-lp-48k24b-stokes-boundary-free = refl`).
+- [`songbook.hypercubical`](songbook.hypercubical) — Verifies the 44-track verbatim lyric anthology and 77-event studio stream ledger (`0` AI-rewritten bars, `216 Hz = 6³ Hz` Ivory Coast fundamental, reversible Feistel `SynKnot` bijection).
+- [`atelier.hypercubical`](atelier.hypercubical) — Verifies bilateral `SafeGate` somatic actuation invariants.
 
-## I. Core 12-Track LP — `(12-Track LP [AIKV])` (Side A `01–06` · Side B `07–12`)
+Also includes the embedded **20-Scene `WONKA BARTARD × VENOM SYMBIOTE` Parody Documentary Score** (`STARRING ERIC REPRID · FEAT. ED YONG · NO LIKENESS, YES NAMES`) with one-click cue playback across all 6 acts.
 
-| # | Side | Track | BPM | Time | Verbatim Lyrics | Web Gatefold | 48kHz / 24-Bit WAV Master |
-| :-: | :-: | :--- | :-: | :-: | :-: | :-: | :-: |
-| **01** | `A` | **ISRAELIAN x MARIE CURIO x REAL LIFE** | `124` | `02:27` | [58 bars](lyrics/track_01.txt) | [▶ Spin](https://avikj.github.io/12-Track-LP-AIKV/?track=1) | [`48k/24b WAV ↓`](https://github.com/avikj/12-Track-LP-AIKV/releases/download/v1.0.0/AIKV_01_ISRAELIAN_x_MARIE_CURIO_x_REAL_LIFE_48k24b.wav) |
-| **02** | `A` | **VLADmIR voeVodSKY** | `130` | `00:52` | [Synth Hook](lyrics/track_02.txt) | [▶ Spin](https://avikj.github.io/12-Track-LP-AIKV/?track=2) | [`48k/24b WAV ↓`](https://github.com/avikj/12-Track-LP-AIKV/releases/download/v1.0.0/AIKV_02_VLADmIR_voeVodSKY_48k24b.wav) |
-| **03** | `A` | **Supercharged Sliders** | `138` | `00:49` | [Synth Hook](lyrics/track_03.txt) | [▶ Spin](https://avikj.github.io/12-Track-LP-AIKV/?track=3) | [`48k/24b WAV ↓`](https://github.com/avikj/12-Track-LP-AIKV/releases/download/v1.0.0/AIKV_03_Supercharged_Sliders_48k24b.wav) |
-| **04** | `A` | **back n forth** | `118` | `00:57` | [Synth Hook](lyrics/track_04.txt) | [▶ Spin](https://avikj.github.io/12-Track-LP-AIKV/?track=4) | [`48k/24b WAV ↓`](https://github.com/avikj/12-Track-LP-AIKV/releases/download/v1.0.0/AIKV_04_back_n_forth_48k24b.wav) |
-| **05** | `A` | **miller avenue** | `110` | `01:01` | [Synth Hook](lyrics/track_05.txt) | [▶ Spin](https://avikj.github.io/12-Track-LP-AIKV/?track=5) | [`48k/24b WAV ↓`](https://github.com/avikj/12-Track-LP-AIKV/releases/download/v1.0.0/AIKV_05_miller_avenue_48k24b.wav) |
-| **06** | `A` | **i love you sunshine** | `118` | `01:05` | [9 bars](lyrics/track_06.txt) | [▶ Spin](https://avikj.github.io/12-Track-LP-AIKV/?track=6) | [`48k/24b WAV ↓`](https://github.com/avikj/12-Track-LP-AIKV/releases/download/v1.0.0/AIKV_06_i_love_you_sunshine_48k24b.wav) |
-| **07** | `B` | **what’s NEXT** | `136` | `00:49` | [1 bars](lyrics/track_07.txt) | [▶ Spin](https://avikj.github.io/12-Track-LP-AIKV/?track=7) | [`48k/24b WAV ↓`](https://github.com/avikj/12-Track-LP-AIKV/releases/download/v1.0.0/AIKV_07_what_s_NEXT_48k24b.wav) |
-| **08** | `B` | **beyond the horizon** | `120` | `01:04` | [20 bars](lyrics/track_08.txt) | [▶ Spin](https://avikj.github.io/12-Track-LP-AIKV/?track=8) | [`48k/24b WAV ↓`](https://github.com/avikj/12-Track-LP-AIKV/releases/download/v1.0.0/AIKV_08_beyond_the_horizon_48k24b.wav) |
-| **09** | `B` | **right to die** | `96` | `01:00` | [Synth Hook](lyrics/track_09.txt) | [▶ Spin](https://avikj.github.io/12-Track-LP-AIKV/?track=9) | [`48k/24b WAV ↓`](https://github.com/avikj/12-Track-LP-AIKV/releases/download/v1.0.0/AIKV_09_right_to_die_48k24b.wav) |
-| **10** | `B` | **faceless** | `126` | `00:53` | [14 bars](lyrics/track_10.txt) | [▶ Spin](https://avikj.github.io/12-Track-LP-AIKV/?track=10) | [`48k/24b WAV ↓`](https://github.com/avikj/12-Track-LP-AIKV/releases/download/v1.0.0/AIKV_10_faceless_48k24b.wav) |
-| **11** | `B` | **Ocean eyes** | `104` | `00:55` | [8 bars](lyrics/track_11.txt) | [▶ Spin](https://avikj.github.io/12-Track-LP-AIKV/?track=11) | [`48k/24b WAV ↓`](https://github.com/avikj/12-Track-LP-AIKV/releases/download/v1.0.0/AIKV_11_Ocean_eyes_48k24b.wav) |
-| **12** | `B` | **restless** | `144` | `00:47` | [12 bars](lyrics/track_12.txt) | [▶ Spin](https://avikj.github.io/12-Track-LP-AIKV/?track=12) | [`48k/24b WAV ↓`](https://github.com/avikj/12-Track-LP-AIKV/releases/download/v1.0.0/AIKV_12_restless_48k24b.wav) |
+## Complete 44-Track Studio Tracklist (`65m 08s` · `1126` Verbatim Bars)
 
-## II. Deluxe Bonus Vault (`Tracks 13–23`) & [Live Master Songbook](https://avikj.github.io/12-Track-LP-AIKV/songbook/)
-
-| # | Edition | Track | BPM | Time | Verbatim Lyrics | Web Gatefold | 48kHz / 24-Bit WAV Master |
-| :-: | :-: | :--- | :-: | :-: | :-: | :-: | :-: |
-| **13** | `DELUXE` | **pacifist bums (Bonus Track)** | `128` | `00:52` | [20 bars](lyrics/track_13.txt) | [▶ Spin](https://avikj.github.io/12-Track-LP-AIKV/?track=13) | [`48k/24b WAV ↓`](https://github.com/avikj/12-Track-LP-AIKV/releases/download/v1.0.0/AIKV_13_pacifist_bums_Bonus_Track_48k24b.wav) |
-| **14** | `DELUXE` | **melanized (brown money)** | `122` | `01:11` | [29 bars](lyrics/track_14.txt) | [▶ Spin](https://avikj.github.io/12-Track-LP-AIKV/?track=14) | [`48k/24b WAV ↓`](https://github.com/avikj/12-Track-LP-AIKV/releases/download/v1.0.0/AIKV_14_melanized_brown_money_48k24b.wav) |
-| **15** | `DELUXE` | **ultraviolet (roaming routeless)** | `126` | `01:01` | [20 bars](lyrics/track_15.txt) | [▶ Spin](https://avikj.github.io/12-Track-LP-AIKV/?track=15) | [`48k/24b WAV ↓`](https://github.com/avikj/12-Track-LP-AIKV/releases/download/v1.0.0/AIKV_15_ultraviolet_roaming_routeless_48k24b.wav) |
-| **16** | `DELUXE` | **obamas nation (abominations)** | `146` | `00:39` | [10 bars](lyrics/track_16.txt) | [▶ Spin](https://avikj.github.io/12-Track-LP-AIKV/?track=16) | [`48k/24b WAV ↓`](https://github.com/avikj/12-Track-LP-AIKV/releases/download/v1.0.0/AIKV_16_obamas_nation_abominations_48k24b.wav) |
-| **17** | `DELUXE` | **911 (badge number)** | `124` | `00:54` | [12 bars](lyrics/track_17.txt) | [▶ Spin](https://avikj.github.io/12-Track-LP-AIKV/?track=17) | [`48k/24b WAV ↓`](https://github.com/avikj/12-Track-LP-AIKV/releases/download/v1.0.0/AIKV_17_911_badge_number_48k24b.wav) |
-| **18** | `DELUXE` | **where's walden** | `116` | `04:19` | [115 bars](lyrics/track_18.txt) | [▶ Spin](https://avikj.github.io/12-Track-LP-AIKV/?track=18) | [`48k/24b WAV ↓`](https://github.com/avikj/12-Track-LP-AIKV/releases/download/v1.0.0/AIKV_18_where_s_walden_48k24b.wav) |
-| **19** | `DELUXE` | **ivory coast** | `114` | `00:59` | [5 bars](lyrics/track_19.txt) | [▶ Spin](https://avikj.github.io/12-Track-LP-AIKV/?track=19) | [`48k/24b WAV ↓`](https://github.com/avikj/12-Track-LP-AIKV/releases/download/v1.0.0/AIKV_19_ivory_coast_48k24b.wav) |
-| **20** | `DELUXE` | **limitluss (no devil in the houwe)** | `108` | `03:51` | [10 bars](lyrics/track_20.txt) | [▶ Spin](https://avikj.github.io/12-Track-LP-AIKV/?track=20) | [`48k/24b WAV ↓`](https://github.com/avikj/12-Track-LP-AIKV/releases/download/v1.0.0/AIKV_20_limitluss_no_devil_in_the_houwe_48k24b.wav) |
-| **21** | `DELUXE` | **im back (seventeen twenny nine)** | `134` | `01:19` | [36 bars](lyrics/track_21.txt) | [▶ Spin](https://avikj.github.io/12-Track-LP-AIKV/?track=21) | [`48k/24b WAV ↓`](https://github.com/avikj/12-Track-LP-AIKV/releases/download/v1.0.0/AIKV_21_im_back_seventeen_twenny_nine_48k24b.wav) |
-| **22** | `DELUXE` | **smokin jet (ss medusa)** | `138` | `00:42` | [12 bars](lyrics/track_22.txt) | [▶ Spin](https://avikj.github.io/12-Track-LP-AIKV/?track=22) | [`48k/24b WAV ↓`](https://github.com/avikj/12-Track-LP-AIKV/releases/download/v1.0.0/AIKV_22_smokin_jet_ss_medusa_48k24b.wav) |
-| **23** | `DELUXE` | **where they aint been (blow theses)** | `132` | `03:21` | [105 bars](lyrics/track_23.txt) | [▶ Spin](https://avikj.github.io/12-Track-LP-AIKV/?track=23) | [`48k/24b WAV ↓`](https://github.com/avikj/12-Track-LP-AIKV/releases/download/v1.0.0/AIKV_23_where_they_aint_been_48k24b.wav) |
-
----
-
-## III. Repository & 5-Stem Audio Architecture
-
-- **[`lp.hypercubical`](lp.hypercubical) & [`songbook.hypercubical`](songbook.hypercubical)** — Zero-dependency 48 kHz WebAudio 5-stem vinyl gatefold player (`SYNTH LEAD` + `VOC/SOUL` + `DRUMS` + `SUB/808` + `MELODY`), dynamic `-2.8 dB @ 1.32 kHz` vocal-pocket EQ, `36.71 Hz` calcaneal sub shelf, BPM-locked `3/16` stereo ping-pong dub delay, and ASR-10 coupled pitch/tempo varispeed.
-- **[`artwork/`](artwork/)** — 22 bespoke 1:1 sleeve plates (`cover_01.jpg` – `cover_22.jpg`).
-- **[`stems/`](stems/)** — 110 phase-coherent 48 kHz separated stems (`track_01` – `track_22` × `5` stems).
-- **[`masters/`](masters/)** — 44 48 kHz stereo web masters (`vocal` & `inst` editions).
-- **[`lyrics/`](lyrics/)** — Verbatim human lyric sheets (`track_01.txt` – `track_22.txt`).
-- **[Lossless 48 kHz / 24-Bit Studio WAV Masters (`v1.0.0`)](https://github.com/avikj/12-Track-LP-AIKV/releases/tag/v1.0.0)** — Full uncompressed 24-bit PCM masters.
-
-© 2026 **aikv**. All rights reserved.
+| # | Track | BPM | Duration | Lyrics |
+|---|---|---:|---:|---|
+| `01` (`01`) | **ISRAELIAN x MARIE CURIO x REAL LIFE** | `124` | `02:27` | 58 verbatim |
+| `02` (`02`) | **VLADmIR voeVodSKY** | `130` | `00:52` | Instrumental / Open Pad |
+| `03` (`03`) | **Supercharged Sliders** | `138` | `00:49` | Instrumental / Open Pad |
+| `04` (`04`) | **back n forth (eastern arabic daytona × workin on dying)** | `118` | `01:21` | 15 verbatim |
+| `05` (`05`) | **miller avenue (business 101 on the 101)** | `110` | `01:05` | 16 verbatim |
+| `06` (`06`) | **i love you sunshine** | `118` | `01:05` | 9 verbatim |
+| `07` (`07`) | **what’s NEXT (ebonic tectonics)** | `136` | `00:49` | 1 verbatim |
+| `08` (`08`) | **beyond the horizon** | `120` | `01:04` | 20 verbatim |
+| `09` (`09`) | **right to die** | `96` | `01:00` | 1 verbatim |
+| `10` (`10`) | **faceless** | `126` | `00:53` | 14 verbatim |
+| `11` (`11`) | **Ocean eyes** | `104` | `00:55` | 8 verbatim |
+| `12` (`12`) | **restless** | `144` | `00:47` | 12 verbatim |
+| `13` (`13`) | **pacifist bums** | `128` | `00:52` | 20 verbatim |
+| `14` (`14`) | **melanized (brown money)** | `122` | `01:11` | 29 verbatim |
+| `15` (`15`) | **ultraviolet (roaming routeless)** | `126` | `01:01` | 20 verbatim |
+| `16` (`16`) | **obamas nation (abominations)** | `146` | `00:39` | 10 verbatim |
+| `17` (`17`) | **911 (badge number)** | `124` | `00:54` | 12 verbatim |
+| `18` (`18`) | **where's walden** | `116` | `04:19` | 115 verbatim |
+| `19` (`19`) | **ivory coast (216 Hz)** | `114` | `00:59` | 5 verbatim |
+| `20` (`20`) | **limitluss (no devil in the houwe)** | `108` | `03:51` | 10 verbatim |
+| `21` (`21`) | **im back (seventeen twenny nine)** | `134` | `01:19` | 36 verbatim |
+| `22` (`22`) | **smokin jet (ss medusa)** | `138` | `00:42` | 12 verbatim |
+| `23` (`23`) | **where they aint been (blow theses ft. GEMIINI)** | `136` | `03:21` | 105 verbatim |
+| `24` (`24`) | **the day da drums died (muthaland)** | `112` | `00:47` | 6 verbatim |
+| `25` (`25`) | **silk n steel (redbone & street)** | `98` | `02:37` | 46 verbatim |
+| `26` (`26`) | **human in the loop (amnesiac)** | `126` | `00:40` | 5 verbatim |
+| `27` (`27`) | **cleopatra juicy (internet bookie)** | `100` | `01:07` | 16 verbatim |
+| `28` (`28`) | **agy × cleopatra (juicy)** | `96` | `02:00` | 38 verbatim |
+| `29` (`29`) | **loved ha on gmail (on the low heitz ft. AGY)** | `110` | `02:46` | 67 verbatim |
+| `30` (`30`) | **cocoa butter kisses (on the low heitz)** | `94` | `01:42` | 32 verbatim |
+| `31` (`31`) | **i love you isabella revolutionary (btw)** | `136` | `01:25` | 38 verbatim |
+| `32` (`32`) | **infrared beam (nutcracker × telluride highnessss)** | `124` | `01:52` | 23 verbatim |
+| `33` (`33`) | **wue wei (petri nettin × im solid)** | `126` | `01:01` | 20 verbatim |
+| `34` (`34`) | **let that note sustain (nikes × liveness)** | `108` | `01:29` | 14 verbatim |
+| `35` (`35`) | **gondola to kenyan canyons (arachnid × wu wei × im solid)** | `120` | `01:52` | 31 verbatim |
+| `36` (`36`) | **two lands in me (coraline n carolyn)** | `96` | `00:40` | 7 verbatim |
+| `37` (`37`) | **neurosalience (reverse n replay that)** | `132` | `00:51` | 9 verbatim |
+| `38` (`38`) | **moissanite coolin em (ft. GEMIINI)** | `122` | `01:58` | 48 verbatim |
+| `39` (`39`) | **maiden of madness (moissainite × ft. GEMIINI)** | `128` | `02:15` | 48 verbatim |
+| `40` (`40`) | **bread for the broken (penniless party × moissainite ft. GEMIINI)** | `128` | `02:38` | 54 verbatim |
+| `41` (`41`) | **unblock me (pablo escybercriminal)** | `124` | `00:54` | 15 verbatim |
+| `42` (`42`) | **stokes & hate (∫dω = ∮∂ω)** | `135` | `01:04` | Instrumental / Open Pad |
+| `43` (`14B`) | **[14B] melanized (360° surround sound instrumental)** | `122` | `01:09` | 29 verbatim |
+| `44` (`40B`) | **[40B] animals ex machinal (conscinence ft. AGY)** | `116` | `02:04` | 52 verbatim |
